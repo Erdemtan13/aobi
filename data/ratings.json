@@ -1,5 +1,5052 @@
 {
   "version": 1,
-  "teams": {},
-  "processedMatchIds": []
+  "teams": {
+    "basketball:richmond spiders": {
+      "name": "Richmond Spiders",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:lafayette": {
+      "name": "Lafayette",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:pittsburgh": {
+      "name": "Pittsburgh",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cleveland state": {
+      "name": "Cleveland State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:florida": {
+      "name": "Florida",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:florida a&m": {
+      "name": "Florida A&M",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:iowa": {
+      "name": "Iowa",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:alabama": {
+      "name": "Alabama",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:texas tech": {
+      "name": "Texas Tech",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:duke": {
+      "name": "Duke",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:orlando magic": {
+      "name": "Orlando Magic",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:sacramento kings": {
+      "name": "Sacramento Kings",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:cleveland cavaliers": {
+      "name": "Cleveland Cavaliers",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:new york knicks": {
+      "name": "New York Knicks",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:charlotte hornets": {
+      "name": "Charlotte Hornets",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:philadelphia 76ers": {
+      "name": "Philadelphia 76ers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wichita state": {
+      "name": "Wichita State",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:jacksonville state": {
+      "name": "Jacksonville State",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:pepperdine": {
+      "name": "Pepperdine",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:quinnipiac": {
+      "name": "Quinnipiac",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:northern iowa": {
+      "name": "Northern Iowa",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bradley": {
+      "name": "Bradley",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:hofstra": {
+      "name": "Hofstra",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:bucknell": {
+      "name": "Bucknell",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:west virginia": {
+      "name": "West Virginia",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:south carolina st": {
+      "name": "South Carolina St",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:west georgia": {
+      "name": "West Georgia",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:queens royals": {
+      "name": "Queens Royals",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:stetson": {
+      "name": "Stetson",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:tarleton": {
+      "name": "Tarleton",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:north alabama": {
+      "name": "North Alabama",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:west florida argonauts": {
+      "name": "West Florida Argonauts",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:monmouth": {
+      "name": "Monmouth",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cornell": {
+      "name": "Cornell",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:high point": {
+      "name": "High Point",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:loyola maryland": {
+      "name": "Loyola Maryland",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:florida gulf coast": {
+      "name": "Florida Gulf Coast",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:abilene christian": {
+      "name": "Abilene Christian",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:liu sharks w": {
+      "name": "LIU Sharks W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:berkeley knights w": {
+      "name": "Berkeley Knights W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:west florida argonauts w": {
+      "name": "West Florida Argonauts W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:north alabama w": {
+      "name": "North Alabama W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:marist w": {
+      "name": "Marist W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:iona w": {
+      "name": "Iona W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:fairfield w": {
+      "name": "Fairfield W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:merrimack warriors w": {
+      "name": "Merrimack Warriors W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ipfw w": {
+      "name": "IPFW W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:bowling green w": {
+      "name": "Bowling Green W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:northwestern w": {
+      "name": "Northwestern W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:eastern illinois w": {
+      "name": "Eastern Illinois W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kennesaw state": {
+      "name": "Kennesaw State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:reinhardt": {
+      "name": "Reinhardt",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:motor city cruise": {
+      "name": "Motor City Cruise",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:college park skyhawks": {
+      "name": "College Park Skyhawks",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:howard": {
+      "name": "Howard",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:nebraska o.": {
+      "name": "Nebraska O.",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:brooklyn nets": {
+      "name": "Brooklyn Nets",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:portland trail blazers": {
+      "name": "Portland Trail Blazers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:miami heat": {
+      "name": "Miami Heat",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:chicago bulls": {
+      "name": "Chicago Bulls",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:quimsa": {
+      "name": "Quimsa",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:gimnasia": {
+      "name": "Gimnasia",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:northwestern st.": {
+      "name": "Northwestern St.",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:se louisiana": {
+      "name": "SE Louisiana",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:east texas a&m": {
+      "name": "East Texas A&M",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:mcneese state": {
+      "name": "McNeese State",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:utrgv": {
+      "name": "UTRGV",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:lamar": {
+      "name": "Lamar",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:lamar w": {
+      "name": "Lamar W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:northwestern st. w": {
+      "name": "Northwestern St. W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:louisiana tech w": {
+      "name": "Louisiana Tech W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:central baptist w": {
+      "name": "Central Baptist W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:hebraica y macabi": {
+      "name": "Hebraica y Macabi",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:penarol": {
+      "name": "Penarol",
+      "sport": "basketball",
+      "rating": 1519.7,
+      "played": 2
+    },
+    "basketball:memphis hustle": {
+      "name": "Memphis Hustle",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:capital city go-go": {
+      "name": "Capital City Go-Go",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:north carolina": {
+      "name": "North Carolina",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:citadel": {
+      "name": "Citadel",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:texas": {
+      "name": "Texas",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:prairie view a&m": {
+      "name": "Prairie View A&M",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kansas state": {
+      "name": "Kansas State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:lindenwood": {
+      "name": "Lindenwood",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:minnesota timberwolves": {
+      "name": "Minnesota Timberwolves",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:phoenix suns": {
+      "name": "Phoenix Suns",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:new orleans pelicans": {
+      "name": "New Orleans Pelicans",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:memphis grizzlies": {
+      "name": "Memphis Grizzlies",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:san antonio spurs": {
+      "name": "San Antonio Spurs",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:milwaukee bucks": {
+      "name": "Milwaukee Bucks",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:texas a&m-cc": {
+      "name": "Texas A&M-CC",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:stephen f. austin": {
+      "name": "Stephen F. Austin",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:south dakota st.": {
+      "name": "South Dakota St.",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wisc. green bay": {
+      "name": "Wisc. Green Bay",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:oregon state": {
+      "name": "Oregon State",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:new mexico": {
+      "name": "New Mexico",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:austin peay": {
+      "name": "Austin Peay",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:lipscomb": {
+      "name": "Lipscomb",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:utah valley state": {
+      "name": "Utah Valley State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:justice college": {
+      "name": "Justice College",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:southern indiana": {
+      "name": "Southern Indiana",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wright state": {
+      "name": "Wright State",
+      "sport": "basketball",
+      "rating": 1482,
+      "played": 2
+    },
+    "basketball:ualr w": {
+      "name": "UALR W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:hendrix college w": {
+      "name": "Hendrix College W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:houston cougars w": {
+      "name": "Houston Cougars W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:baylor w": {
+      "name": "Baylor W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:new mexico state": {
+      "name": "New Mexico State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:nelson": {
+      "name": "Nelson",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:arizona": {
+      "name": "Arizona",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:northern illinois": {
+      "name": "Northern Illinois",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:illinois state": {
+      "name": "Illinois State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:belmont": {
+      "name": "Belmont",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:montana": {
+      "name": "Montana",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:providence argos": {
+      "name": "Providence Argos",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:utep": {
+      "name": "UTEP",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:kent state": {
+      "name": "Kent State",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:los angeles lakers": {
+      "name": "Los Angeles Lakers",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:indiana pacers": {
+      "name": "Indiana Pacers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:los angeles clippers": {
+      "name": "Los Angeles Clippers",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:denver nuggets": {
+      "name": "Denver Nuggets",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:new zealand breakers": {
+      "name": "New Zealand Breakers",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:brisbane bullets": {
+      "name": "Brisbane Bullets",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:adelaide lightning w": {
+      "name": "Adelaide Lightning W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:bendigo w": {
+      "name": "Bendigo W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:seoul thunders": {
+      "name": "Seoul Thunders",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:mobis phoebus": {
+      "name": "Mobis Phoebus",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sichuan w": {
+      "name": "Sichuan W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wuhan w": {
+      "name": "Wuhan W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:shaanxi tianze w": {
+      "name": "Shaanxi Tianze W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:guizhou w": {
+      "name": "Guizhou W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:hebei w": {
+      "name": "Hebei W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:liaoning w": {
+      "name": "Liaoning W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:henan w": {
+      "name": "Henan W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:shanxi xing rui w": {
+      "name": "Shanxi Xing Rui W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:guangxi w": {
+      "name": "Guangxi W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:fujian w": {
+      "name": "Fujian W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:beijing w": {
+      "name": "Beijing W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:zhejiang golden bulls w": {
+      "name": "Zhejiang Golden Bulls W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:beijing": {
+      "name": "Beijing",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:jiangsu dragons": {
+      "name": "Jiangsu Dragons",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:jilin": {
+      "name": "Jilin",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:shandong": {
+      "name": "Shandong",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kyiv basket w": {
+      "name": "Kyiv Basket W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:budivelnyk w": {
+      "name": "Budivelnyk W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ummc ekaterinburg w": {
+      "name": "UMMC Ekaterinburg W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:nadezhda w": {
+      "name": "Nadezhda W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:victoria brest w": {
+      "name": "Victoria Brest W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:olimpia grodno 2 w": {
+      "name": "Olimpia Grodno 2 W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:gence": {
+      "name": "Gence",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:scm craiova": {
+      "name": "SCM Craiova",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sportul bucuresti w": {
+      "name": "Sportul Bucuresti W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:sepsi sic w": {
+      "name": "Sepsi SIC W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:liepajas papirs/lsss w": {
+      "name": "Liepajas Papirs/LSSS W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:lcc w": {
+      "name": "LCC W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:bc minsk youth w": {
+      "name": "BC Minsk Youth W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:olimpia grodno w": {
+      "name": "Olimpia Grodno W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:al ahli": {
+      "name": "Al Ahli",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:al khor": {
+      "name": "Al Khor",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bkk radnicki": {
+      "name": "BKK Radnicki",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:sloga": {
+      "name": "Sloga",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kibirkstis vilnius w": {
+      "name": "Kibirkstis Vilnius W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ttt riga w": {
+      "name": "TTT Riga W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:plzen": {
+      "name": "Plzen",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:olomoucko": {
+      "name": "Olomoucko",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:jelenia gora w": {
+      "name": "Jelenia Gora W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:pruszkow w": {
+      "name": "Pruszkow W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:wisla krakow w": {
+      "name": "Wisla Krakow W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:azs poznan w": {
+      "name": "AZS Poznan W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:cska moscow": {
+      "name": "CSKA Moscow",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:samara": {
+      "name": "Samara",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bahcesehir kol.": {
+      "name": "Bahcesehir Kol.",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:kk bosna": {
+      "name": "KK Bosna",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:kolossos rhodes": {
+      "name": "Kolossos Rhodes",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:rilski sportist": {
+      "name": "Rilski Sportist",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:vytis vdu": {
+      "name": "Vytis VDU",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:suduva-mantinga": {
+      "name": "Suduva-Mantinga",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:vilkaviskis": {
+      "name": "Vilkaviskis",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:zalgiris kaunas 2": {
+      "name": "Zalgiris Kaunas 2",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:richmond spiders w": {
+      "name": "Richmond Spiders W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:campbell fighting camels w": {
+      "name": "Campbell Fighting Camels W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:northeastern w": {
+      "name": "Northeastern W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:umass lowell w": {
+      "name": "UMass Lowell W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wisconsin herd": {
+      "name": "Wisconsin Herd",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:salt lake city stars": {
+      "name": "Salt Lake City Stars",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:alytaus patriotai": {
+      "name": "Alytaus Patriotai",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:omega-tauras": {
+      "name": "Omega-Tauras",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:usti n. labem": {
+      "name": "Usti n. Labem",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:hradec kralove": {
+      "name": "Hradec Kralove",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:zenit petersburg": {
+      "name": "Zenit Petersburg",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:dynamo vladivostok": {
+      "name": "Dynamo Vladivostok",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:maccabi rehovot": {
+      "name": "Maccabi Rehovot",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:otef darom": {
+      "name": "Otef Darom",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:elitzur maccabi netanya": {
+      "name": "Elitzur Maccabi Netanya",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:maccabi petah tikva": {
+      "name": "Maccabi Petah Tikva",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:h. hevel modiin": {
+      "name": "H. Hevel Modiin",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:migdal haemek": {
+      "name": "Migdal Haemek",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:maccabi kiryat gat": {
+      "name": "Maccabi Kiryat Gat",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:elitzur shomron": {
+      "name": "Elitzur Shomron",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:srsni pisek": {
+      "name": "Srsni Pisek",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:nh ostrava": {
+      "name": "NH Ostrava",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:usk prague": {
+      "name": "USK Prague",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:brno": {
+      "name": "Brno",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:nanterre": {
+      "name": "Nanterre",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:trabzonspor": {
+      "name": "Trabzonspor",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sabah bc": {
+      "name": "Sabah BC",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:rytas": {
+      "name": "Rytas",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:neptunas": {
+      "name": "Neptunas",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:buducnost": {
+      "name": "Buducnost",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:lietkabelis": {
+      "name": "Lietkabelis",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:balkan": {
+      "name": "Balkan",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:spisski rytieri": {
+      "name": "Spisski Rytieri",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:slovan bratislava": {
+      "name": "Slovan Bratislava",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:besiktas": {
+      "name": "Besiktas",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:fenerbahce": {
+      "name": "Fenerbahce",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:lublin w": {
+      "name": "Lublin W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bochnia w": {
+      "name": "Bochnia W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sosnowiec w": {
+      "name": "Sosnowiec W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:torun w": {
+      "name": "Torun W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:krosno": {
+      "name": "Krosno",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:gks tychy": {
+      "name": "GKS Tychy",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:keravnos": {
+      "name": "Keravnos",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:nancy": {
+      "name": "Nancy",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:szolnoki olaj": {
+      "name": "Szolnoki Olaj",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:oostende": {
+      "name": "Oostende",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:iu indy": {
+      "name": "IU Indy",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:charleston southern": {
+      "name": "Charleston Southern",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:latvijas universitate": {
+      "name": "Latvijas Universitate",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:tal tech": {
+      "name": "Tal Tech",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bk liepaja": {
+      "name": "BK Liepaja",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bk ogre": {
+      "name": "BK Ogre",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:tartu ulikool": {
+      "name": "Tartu Ulikool",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:wurzburg": {
+      "name": "Wurzburg",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:ironi nahariya": {
+      "name": "Ironi Nahariya",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ramat hasharon": {
+      "name": "Ramat Hasharon",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:dinamo bucharest": {
+      "name": "Dinamo Bucharest",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:zielona gora": {
+      "name": "Zielona Gora",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:william & mary": {
+      "name": "William & Mary",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:coastal carolina": {
+      "name": "Coastal Carolina",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:southeast missouri state": {
+      "name": "Southeast Missouri State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:smwc pomeroys": {
+      "name": "SMWC Pomeroys",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:tulane": {
+      "name": "Tulane",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:western kentucky": {
+      "name": "Western Kentucky",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:james madison w": {
+      "name": "James Madison W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:georgia southern w": {
+      "name": "Georgia Southern W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:northern kentucky norse w": {
+      "name": "Northern Kentucky Norse W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:marshall thundering w": {
+      "name": "Marshall Thundering W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:south dakota w": {
+      "name": "South Dakota W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bellevue w": {
+      "name": "Bellevue W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:miami hurricanes w": {
+      "name": "Miami Hurricanes W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:boston college w": {
+      "name": "Boston College W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:marquette w": {
+      "name": "Marquette W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:alabama a&m w": {
+      "name": "Alabama A&M W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:illinois fighting illini w": {
+      "name": "Illinois Fighting Illini W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:old dominion w": {
+      "name": "Old Dominion W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:purdue w": {
+      "name": "Purdue W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:western michigan w": {
+      "name": "Western Michigan W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:uab w": {
+      "name": "UAB W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ut martin w": {
+      "name": "UT Martin W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:siauliai w": {
+      "name": "Siauliai W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ttt riga juniores w": {
+      "name": "TTT Riga Juniores W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:noblesville boom": {
+      "name": "Noblesville Boom",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:oklahoma city blue": {
+      "name": "Oklahoma City Blue",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:varese": {
+      "name": "Varese",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:murcia": {
+      "name": "Murcia",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bamberg": {
+      "name": "Bamberg",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:peristeri": {
+      "name": "Peristeri",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kosice wolves": {
+      "name": "Kosice Wolves",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bkm lucenec": {
+      "name": "BKM Lucenec",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:heidelberg": {
+      "name": "Heidelberg",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:koln": {
+      "name": "Koln",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:kirchheim": {
+      "name": "Kirchheim",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:gottingen": {
+      "name": "Gottingen",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:orangeacademy": {
+      "name": "OrangeAcademy",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:giessen": {
+      "name": "Giessen",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:trento": {
+      "name": "Trento",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:jl bourg": {
+      "name": "JL Bourg",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:slask wroclaw": {
+      "name": "Slask Wroclaw",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:chemnitz": {
+      "name": "Chemnitz",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:aris": {
+      "name": "Aris",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:rostock": {
+      "name": "Rostock",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:gernika bizkaia w": {
+      "name": "Gernika Bizkaia W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:idk gipuzkoa w": {
+      "name": "IDK Gipuzkoa W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:leganes w": {
+      "name": "Leganes W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:estepona w": {
+      "name": "Estepona W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:araski w": {
+      "name": "Araski W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:zaragoza w": {
+      "name": "Zaragoza W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:basket 25 bydgoszcz w": {
+      "name": "Basket 25 Bydgoszcz W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:sleza wroclaw w": {
+      "name": "Sleza Wroclaw W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:kotwica kolobrzeg": {
+      "name": "Kotwica Kolobrzeg",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wkk wroclaw": {
+      "name": "WKK Wroclaw",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:orlovik": {
+      "name": "Orlovik",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:siroki brijeg": {
+      "name": "Siroki Brijeg",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:levice": {
+      "name": "Levice",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:basquet girona": {
+      "name": "Basquet Girona",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:mzt skopje": {
+      "name": "MZT Skopje",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:dziki warszawa": {
+      "name": "Dziki Warszawa",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:georgia state": {
+      "name": "Georgia State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:coastal georgia": {
+      "name": "Coastal Georgia",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:nc state": {
+      "name": "NC State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:alabama a&m": {
+      "name": "Alabama A&M",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:new hampshire wildcats": {
+      "name": "New Hampshire Wildcats",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:fairfield": {
+      "name": "Fairfield",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:old dominion": {
+      "name": "Old Dominion",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:newport apprentice": {
+      "name": "Newport Apprentice",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:st. peters": {
+      "name": "St. Peters",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:kean": {
+      "name": "Kean",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ucf knights": {
+      "name": "UCF Knights",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:towson": {
+      "name": "Towson",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kentucky": {
+      "name": "Kentucky",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:sacred heart": {
+      "name": "Sacred Heart",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:utsa roadrunners": {
+      "name": "UTSA Roadrunners",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:huston tillotson": {
+      "name": "Huston Tillotson",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wake forest w": {
+      "name": "Wake Forest W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:furman paladins w": {
+      "name": "Furman Paladins W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:virginia cavaliers w": {
+      "name": "Virginia Cavaliers W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:stony brook w": {
+      "name": "Stony Brook W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:unc wilmington w": {
+      "name": "UNC Wilmington W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:gardner webb w": {
+      "name": "Gardner Webb W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:st. john's (n.y.) w": {
+      "name": "St. John's (N.Y.) W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:new haven chargers w": {
+      "name": "New Haven Chargers W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ohio bobcats w": {
+      "name": "Ohio Bobcats W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:davidson w": {
+      "name": "Davidson W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:appalachian state w": {
+      "name": "Appalachian State W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:carolina university w": {
+      "name": "Carolina University W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:n. carolina central w": {
+      "name": "N. Carolina Central W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:queens royals w": {
+      "name": "Queens Royals W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:florida gators w": {
+      "name": "Florida Gators W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:florida a&m w": {
+      "name": "Florida A&M W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:uic w": {
+      "name": "UIC W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:valparaiso w": {
+      "name": "Valparaiso W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:toledo w": {
+      "name": "Toledo W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:oakland w": {
+      "name": "Oakland W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:texas a&m w": {
+      "name": "Texas A&M W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:prairie view a&m w": {
+      "name": "Prairie View A&M W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bremerhaven": {
+      "name": "Bremerhaven",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:artland": {
+      "name": "Artland",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:etb miners": {
+      "name": "ETB Miners",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:paderborn": {
+      "name": "Paderborn",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:antwerp giants": {
+      "name": "Antwerp Giants",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:aek athens": {
+      "name": "AEK Athens",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:estudiantes w": {
+      "name": "Estudiantes W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:mallorca palma w": {
+      "name": "Mallorca Palma W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:salon vilpas": {
+      "name": "Salon Vilpas",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:szombathely": {
+      "name": "Szombathely",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:nsa": {
+      "name": "NSA",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:chabeb batroun": {
+      "name": "Chabeb Batroun",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:westchester": {
+      "name": "Westchester",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:texas legends": {
+      "name": "Texas Legends",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:hapoel tel aviv": {
+      "name": "Hapoel Tel Aviv",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:partizan mozzart bet": {
+      "name": "Partizan Mozzart Bet",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bilbao": {
+      "name": "Bilbao",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:igokea": {
+      "name": "Igokea",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:alba berlin": {
+      "name": "Alba Berlin",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:slavia prague era nbk": {
+      "name": "Slavia Prague ERA NBK",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:nantes": {
+      "name": "Nantes",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:la rochelle": {
+      "name": "La Rochelle",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:quimper": {
+      "name": "Quimper",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:denain-voltaire": {
+      "name": "Denain-Voltaire",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:le havre": {
+      "name": "Le Havre",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:chalons-reims": {
+      "name": "Chalons-Reims",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:hyeres-toulon": {
+      "name": "Hyeres-Toulon",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:poitiers": {
+      "name": "Poitiers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:caen": {
+      "name": "Caen",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:ada blois": {
+      "name": "Ada Blois",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:aix maurienne": {
+      "name": "Aix Maurienne",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:antibes": {
+      "name": "Antibes",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:lyon-villeurbanne": {
+      "name": "Lyon-Villeurbanne",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:barcelona": {
+      "name": "Barcelona",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:bayern": {
+      "name": "Bayern",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:olympiacos": {
+      "name": "Olympiacos",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:widzew lodz w": {
+      "name": "Widzew Lodz W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:polonia warszawa w": {
+      "name": "Polonia Warszawa W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:bowling green": {
+      "name": "Bowling Green",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cornerstone": {
+      "name": "Cornerstone",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:pau-orthez": {
+      "name": "Pau-Orthez",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:boulazac": {
+      "name": "Boulazac",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:clemson": {
+      "name": "Clemson",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:colgate": {
+      "name": "Colgate",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:davidson": {
+      "name": "Davidson",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ut martin": {
+      "name": "UT Martin",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:north texas": {
+      "name": "North Texas",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southwest mustangs": {
+      "name": "Southwest Mustangs",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:rice": {
+      "name": "Rice",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:texas southern": {
+      "name": "Texas Southern",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:missouri state w": {
+      "name": "Missouri State W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:austin peay w": {
+      "name": "Austin Peay W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:belmont bruins w": {
+      "name": "Belmont Bruins W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:bradley w": {
+      "name": "Bradley W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:siu edwardsville w": {
+      "name": "Siu Edwardsville W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:st. francis (il) w": {
+      "name": "St. Francis (IL) W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:armann w": {
+      "name": "Armann W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:stjarnan w": {
+      "name": "Stjarnan W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:haukar w": {
+      "name": "Haukar W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:grindavik w": {
+      "name": "Grindavik W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:san pablo burgos": {
+      "name": "San Pablo Burgos",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:tortona": {
+      "name": "Tortona",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:vichy": {
+      "name": "Vichy",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:fos-sur-mer": {
+      "name": "Fos-sur-Mer",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:st etienne": {
+      "name": "St Etienne",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:orleans": {
+      "name": "Orleans",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:levallois": {
+      "name": "Levallois",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:evreux": {
+      "name": "Evreux",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:asa": {
+      "name": "ASA",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:rouen": {
+      "name": "Rouen",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:virtus bologna": {
+      "name": "Virtus Bologna",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:real madrid": {
+      "name": "Real Madrid",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:laketown squadron": {
+      "name": "Laketown Squadron",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:iowa wolves": {
+      "name": "Iowa Wolves",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:valencia w": {
+      "name": "Valencia W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:jairis w": {
+      "name": "Jairis W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:bc roma": {
+      "name": "BC Roma",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:manresa": {
+      "name": "Manresa",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ensino w": {
+      "name": "Ensino W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:meins avenida w": {
+      "name": "Meins Avenida W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:ferrol w": {
+      "name": "Ferrol W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:celta w": {
+      "name": "Celta W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:colorado": {
+      "name": "Colorado",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:north dakota": {
+      "name": "North Dakota",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:louisiana tech": {
+      "name": "Louisiana Tech",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:jackson state": {
+      "name": "Jackson State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:montana state": {
+      "name": "Montana State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:northwest": {
+      "name": "Northwest",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:cs fullerton": {
+      "name": "CS Fullerton",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:grace college lancers": {
+      "name": "Grace College Lancers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:james madison": {
+      "name": "James Madison",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:coppin state": {
+      "name": "Coppin State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:eastern illinois": {
+      "name": "Eastern Illinois",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ewu phantoms": {
+      "name": "EWU Phantoms",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:california golden bears w": {
+      "name": "California Golden Bears W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southern utah w": {
+      "name": "Southern Utah W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:umkc w": {
+      "name": "UMKC W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:lindenwood w": {
+      "name": "Lindenwood W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:denver w": {
+      "name": "Denver W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wyoming w": {
+      "name": "Wyoming W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:northern colorado w": {
+      "name": "Northern Colorado W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:north texas w": {
+      "name": "North Texas W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wake forest": {
+      "name": "Wake Forest",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:presbyterian": {
+      "name": "Presbyterian",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:syracuse": {
+      "name": "Syracuse",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:binghamton": {
+      "name": "Binghamton",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:brown": {
+      "name": "Brown",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:stony brook": {
+      "name": "Stony Brook",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ucla": {
+      "name": "UCLA",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:uc riverside": {
+      "name": "UC Riverside",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:south carolina": {
+      "name": "South Carolina",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:n. carolina central": {
+      "name": "N. Carolina Central",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:san diego toreros": {
+      "name": "San Diego Toreros",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:csu bakersfield": {
+      "name": "CSU Bakersfield",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ole miss": {
+      "name": "Ole Miss",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southern miss": {
+      "name": "Southern Miss",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:ohio state": {
+      "name": "Ohio State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:miss. valley st.": {
+      "name": "Miss. Valley St.",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:liberty": {
+      "name": "Liberty",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:md.-east. shore": {
+      "name": "Md.-East. Shore",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:boise state w": {
+      "name": "Boise State W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:saint marys gaels w": {
+      "name": "Saint Marys Gaels W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:fresno state bulldogs w": {
+      "name": "Fresno State Bulldogs W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:hawaii w": {
+      "name": "Hawaii W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:grand rapids gold": {
+      "name": "Grand Rapids Gold",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:santa cruz warriors": {
+      "name": "Santa Cruz Warriors",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:long beach state": {
+      "name": "Long Beach State",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:portland": {
+      "name": "Portland",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:pacific w": {
+      "name": "Pacific W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:texas a&m-cc w": {
+      "name": "Texas A&M-CC W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:nevada w": {
+      "name": "Nevada W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:loyola marymount w": {
+      "name": "Loyola Marymount W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sioux falls skyforce": {
+      "name": "Sioux Falls Skyforce",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:maine celtics": {
+      "name": "Maine Celtics",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:nacional": {
+      "name": "Nacional",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:larranaga": {
+      "name": "Larranaga",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:unifacisa": {
+      "name": "Unifacisa",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:pato": {
+      "name": "Pato",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wofford": {
+      "name": "Wofford",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:western carolina": {
+      "name": "Western Carolina",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:rhode island": {
+      "name": "Rhode Island",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:buffalo": {
+      "name": "Buffalo",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:penn": {
+      "name": "Penn",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:american university": {
+      "name": "American University",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:kansas": {
+      "name": "Kansas",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:indiana state": {
+      "name": "Indiana State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:florida state": {
+      "name": "Florida State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bethune-cookman": {
+      "name": "Bethune-Cookman",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:drexel": {
+      "name": "Drexel",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:norfolk state": {
+      "name": "Norfolk State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:charlotte": {
+      "name": "Charlotte",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:n. carolina a&t": {
+      "name": "N. Carolina A&T",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:california": {
+      "name": "California",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:northeastern": {
+      "name": "Northeastern",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:san diego state": {
+      "name": "San Diego State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:liu sharks": {
+      "name": "LIU Sharks",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:michigan state": {
+      "name": "Michigan State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:oakland": {
+      "name": "Oakland",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:lsu": {
+      "name": "LSU",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:louisiana lafayette": {
+      "name": "Louisiana Lafayette",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:loyola marymount": {
+      "name": "Loyola Marymount",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:wyoming": {
+      "name": "Wyoming",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:arkansas state w": {
+      "name": "Arkansas State W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:southern indiana w": {
+      "name": "Southern Indiana W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:creighton bluejays w": {
+      "name": "Creighton Bluejays W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:butler w": {
+      "name": "Butler W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:villanova": {
+      "name": "Villanova",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:providence": {
+      "name": "Providence",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:raptors 905": {
+      "name": "Raptors 905",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:stockton kings": {
+      "name": "Stockton Kings",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:miami (ohio)": {
+      "name": "Miami (Ohio)",
+      "sport": "basketball",
+      "rating": 1508.9,
+      "played": 1
+    },
+    "basketball:arkansas": {
+      "name": "Arkansas",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:central michigan": {
+      "name": "Central Michigan",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:boston college": {
+      "name": "Boston College",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:stonehill": {
+      "name": "Stonehill",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:chattanooga mocs": {
+      "name": "Chattanooga Mocs",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:samford": {
+      "name": "Samford",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:east tennessee st": {
+      "name": "East Tennessee St",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:furman": {
+      "name": "Furman",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:washington wizards": {
+      "name": "Washington Wizards",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:toronto raptors": {
+      "name": "Toronto Raptors",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:independiente de oliva": {
+      "name": "Independiente de Oliva",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:platense": {
+      "name": "Platense",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:argentino": {
+      "name": "Argentino",
+      "sport": "basketball",
+      "rating": 1491.2,
+      "played": 1
+    },
+    "basketball:radford": {
+      "name": "Radford",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:elon": {
+      "name": "Elon",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:vcu rams": {
+      "name": "VCU Rams",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:morgan state": {
+      "name": "Morgan State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:princeton": {
+      "name": "Princeton",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:temple": {
+      "name": "Temple",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:penn state": {
+      "name": "Penn State",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:saint josephs hawks": {
+      "name": "Saint Josephs Hawks",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:indiana": {
+      "name": "Indiana",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:fairleigh dickinson": {
+      "name": "Fairleigh Dickinson",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:georgia tech": {
+      "name": "Georgia Tech",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:longwood": {
+      "name": "Longwood",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:george mason": {
+      "name": "George Mason",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:bryant university": {
+      "name": "Bryant University",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:fresno state": {
+      "name": "Fresno State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:uc santa barbara": {
+      "name": "UC Santa Barbara",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:drake": {
+      "name": "Drake",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southern illinois": {
+      "name": "Southern Illinois",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:charleston": {
+      "name": "Charleston",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:south florida": {
+      "name": "South Florida",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:cincinnati": {
+      "name": "Cincinnati",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:marist": {
+      "name": "Marist",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:st. thomas (minn.) w": {
+      "name": "St. Thomas (Minn.) W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:wisc. green bay w": {
+      "name": "Wisc. Green Bay W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:dayton w": {
+      "name": "Dayton W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:coppin state w": {
+      "name": "Coppin State W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:northern iowa panthers w": {
+      "name": "Northern Iowa Panthers W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southern illinois w": {
+      "name": "Southern Illinois W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:tennessee tech": {
+      "name": "Tennessee Tech",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:mercer": {
+      "name": "Mercer",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:san jose state": {
+      "name": "San Jose State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:uc san diego": {
+      "name": "UC San Diego",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:san martin": {
+      "name": "San Martin",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:la union": {
+      "name": "La Union",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:aguada": {
+      "name": "Aguada",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:malvin": {
+      "name": "Malvin",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:depaul": {
+      "name": "DePaul",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:canisius": {
+      "name": "Canisius",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:grand canyon": {
+      "name": "Grand Canyon",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:umbc retrievers": {
+      "name": "UMBC Retrievers",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:oklahoma city thunder": {
+      "name": "Oklahoma City Thunder",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:detroit pistons": {
+      "name": "Detroit Pistons",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:memphis": {
+      "name": "Memphis",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ualr": {
+      "name": "UALR",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:missouri": {
+      "name": "Missouri",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:chicago state": {
+      "name": "Chicago State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:oral roberts": {
+      "name": "Oral Roberts",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:central baptist": {
+      "name": "Central Baptist",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:tcu": {
+      "name": "TCU",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:houston christian": {
+      "name": "Houston Christian",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:wisconsin": {
+      "name": "Wisconsin",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:ipfw": {
+      "name": "IPFW",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:cleveland charge": {
+      "name": "Cleveland Charge",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:mexico city capitanes": {
+      "name": "Mexico City Capitanes",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:lanus": {
+      "name": "Lanus",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:san lorenzo": {
+      "name": "San Lorenzo",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:smu mustangs": {
+      "name": "SMU Mustangs",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:oklahoma": {
+      "name": "Oklahoma",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:xavier": {
+      "name": "Xavier",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:creighton": {
+      "name": "Creighton",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:arkansas state": {
+      "name": "Arkansas State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:crowley's ridge": {
+      "name": "Crowley's Ridge",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:auburn": {
+      "name": "Auburn",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:lehigh": {
+      "name": "Lehigh",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:valparaiso": {
+      "name": "Valparaiso",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:evansville": {
+      "name": "Evansville",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:utah utes": {
+      "name": "Utah Utes",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:southern utah": {
+      "name": "Southern Utah",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:brigham young": {
+      "name": "Brigham Young",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:la salle": {
+      "name": "La Salle",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:st. marys (ca)": {
+      "name": "St. Marys (CA)",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:harvard": {
+      "name": "Harvard",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:seattle": {
+      "name": "Seattle",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:uc davis": {
+      "name": "UC Davis",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:east. washington": {
+      "name": "East. Washington",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:washington state": {
+      "name": "Washington State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:usc": {
+      "name": "USC",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:western michigan": {
+      "name": "Western Michigan",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:unlv": {
+      "name": "UNLV",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cal poly": {
+      "name": "Cal Poly",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:sacramento state": {
+      "name": "Sacramento State",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:pacific": {
+      "name": "Pacific",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:cs northridge": {
+      "name": "CS Northridge",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:north dakota st": {
+      "name": "North Dakota St",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:golden state warriors": {
+      "name": "Golden State Warriors",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:dallas mavericks": {
+      "name": "Dallas Mavericks",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:hawaii": {
+      "name": "Hawaii",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:alabama state": {
+      "name": "Alabama State",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:townsville w": {
+      "name": "Townsville W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:tasmania jewels w": {
+      "name": "Tasmania Jewels W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:melbourne united": {
+      "name": "Melbourne United",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:cairns taipans": {
+      "name": "Cairns Taipans",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "football:estrella": {
+      "name": "Estrella",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:rca": {
+      "name": "RCA",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:arnett gardens": {
+      "name": "Arnett Gardens",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:racing united": {
+      "name": "Racing United",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:dewa united": {
+      "name": "Dewa United",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:bali united": {
+      "name": "Bali United",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:java united": {
+      "name": "Java United",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:pss sleman": {
+      "name": "PSS Sleman",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:psim yogyakarta": {
+      "name": "PSIM Yogyakarta",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:garudayaksa": {
+      "name": "Garudayaksa",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:abahani": {
+      "name": "Abahani",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:rahmatgonj mfs": {
+      "name": "Rahmatgonj MFS",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:fakirerpool": {
+      "name": "Fakirerpool",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:chattogram": {
+      "name": "Chattogram",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:brothers union": {
+      "name": "Brothers Union",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:fortis": {
+      "name": "Fortis",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:hoang anh gia lai": {
+      "name": "Hoang Anh Gia Lai",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:hồng lĩnh hà tĩnh": {
+      "name": "Hồng Lĩnh Hà Tĩnh",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:mes kerman": {
+      "name": "Mes Kerman",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:pars jonoubi jam": {
+      "name": "Pars Jonoubi JAM",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:saipa": {
+      "name": "Saipa",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:fard alborz": {
+      "name": "Fard Alborz",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:rayong fc": {
+      "name": "Rayong FC",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:sisaket united": {
+      "name": "Sisaket United",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:sporting braga u23": {
+      "name": "Sporting Braga U23",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:estrela u23": {
+      "name": "Estrela U23",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:portimonense u23": {
+      "name": "Portimonense U23",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:leixões u23": {
+      "name": "Leixões U23",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:farense u23": {
+      "name": "Farense U23",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:penafiel u23": {
+      "name": "Penafiel U23",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:phu dong": {
+      "name": "Phu Dong",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:viettel": {
+      "name": "Viettel",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:malole": {
+      "name": "Malole",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:saint eloi lupopo": {
+      "name": "Saint Eloi Lupopo",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:bengaluru": {
+      "name": "Bengaluru",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:minerva punjab": {
+      "name": "Minerva Punjab",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:konyaspor": {
+      "name": "Konyaspor",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:ümraniyespor": {
+      "name": "Ümraniyespor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:bangkok united": {
+      "name": "Bangkok United",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:chiangrai united": {
+      "name": "Chiangrai United",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:persebaya surabaya": {
+      "name": "Persebaya Surabaya",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:persik kediri": {
+      "name": "Persik Kediri",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:persijap": {
+      "name": "Persijap",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:persija": {
+      "name": "Persija",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:al-raed": {
+      "name": "Al-Raed",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al jandal": {
+      "name": "Al Jandal",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:al zulfi": {
+      "name": "Al Zulfi",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al okhdood": {
+      "name": "Al Okhdood",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:smail": {
+      "name": "Smail",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:oman club": {
+      "name": "Oman Club",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:es tunis": {
+      "name": "ES Tunis",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:es zarzis": {
+      "name": "ES Zarzis",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:bolton wanderers res.": {
+      "name": "Bolton Wanderers Res.",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:wigan athletic u21": {
+      "name": "Wigan Athletic U21",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:hull city u21": {
+      "name": "Hull City U21",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:huddersfield town u21": {
+      "name": "Huddersfield Town U21",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:sheffield wednesday u21": {
+      "name": "Sheffield Wednesday U21",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:peterborough united u21": {
+      "name": "Peterborough United U21",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:maroons": {
+      "name": "Maroons",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:express": {
+      "name": "Express",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:mbarara city": {
+      "name": "Mbarara City",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:bul": {
+      "name": "BUL",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:police": {
+      "name": "Police",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:ura": {
+      "name": "URA",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:al-hilal omdurman ii": {
+      "name": "Al-Hilal Omdurman II",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al rabita alsaleem": {
+      "name": "Al Rabita Alsaleem",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:dabrosa halfa": {
+      "name": "Dabrosa Halfa",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:al-mergheni": {
+      "name": "Al-Mergheni",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:jendouba sport": {
+      "name": "Jendouba Sport",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:co medenine": {
+      "name": "CO Medenine",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:kalaâ sport": {
+      "name": "Kalaâ Sport",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:olympique du kef": {
+      "name": "Olympique du Kef",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:korba": {
+      "name": "Korba",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:as kasserine": {
+      "name": "AS Kasserine",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:ksour essef": {
+      "name": "Ksour Essef",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:egs gafsa": {
+      "name": "EGS Gafsa",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:redeyef": {
+      "name": "Redeyef",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:ariana": {
+      "name": "Ariana",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:stade gabesien": {
+      "name": "Stade Gabesien",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:js kairouanaise": {
+      "name": "JS Kairouanaise",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:dhofar": {
+      "name": "Dhofar",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:bahla": {
+      "name": "Bahla",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:kasımpaşa": {
+      "name": "Kasımpaşa",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:yeşilyurt belediyespor": {
+      "name": "Yeşilyurt Belediyespor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:goa": {
+      "name": "Goa",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:atk mohun bagan": {
+      "name": "ATK Mohun Bagan",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:al merreikh port sudan": {
+      "name": "Al Merreikh Port Sudan",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:al shorta": {
+      "name": "Al Shorta",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:tigres uanl": {
+      "name": "Tigres UANL",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:fc juarez": {
+      "name": "FC Juarez",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:cercle mbéri": {
+      "name": "Cercle Mbéri",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:lozo": {
+      "name": "Lozo",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:estoril u23": {
+      "name": "Estoril U23",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:vizela u23": {
+      "name": "Vizela U23",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:famalicão u23": {
+      "name": "Famalicão U23",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:academico viseu u23": {
+      "name": "Academico Viseu U23",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:felgueiras u23": {
+      "name": "Felgueiras U23",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:sporting cp u23": {
+      "name": "Sporting CP U23",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:gil vicente u23": {
+      "name": "Gil Vicente U23",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:benfica u23": {
+      "name": "Benfica U23",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:moreirense u23": {
+      "name": "Moreirense U23",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:união leiria u23": {
+      "name": "União Leiria U23",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:santa clara u23": {
+      "name": "Santa Clara U23",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:rio ave u23": {
+      "name": "Rio Ave U23",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:torreense u23": {
+      "name": "Torreense U23",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:marítimo u23": {
+      "name": "Marítimo U23",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:sumqayıt": {
+      "name": "Sumqayıt",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:kapaz": {
+      "name": "Kapaz",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:abu qair semad": {
+      "name": "Abu Qair Semad",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:wadi degla": {
+      "name": "Wadi Degla",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:asyut petrol": {
+      "name": "Asyut Petrol",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:enppi": {
+      "name": "Enppi",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:adana 01 fk": {
+      "name": "Adana 01 FK",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:amed": {
+      "name": "Amed",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:jeddah club": {
+      "name": "Jeddah Club",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al anwar": {
+      "name": "Al Anwar",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:başakşehir": {
+      "name": "Başakşehir",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:bursaspor": {
+      "name": "Bursaspor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:al musannah": {
+      "name": "Al Musannah",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:al seeb": {
+      "name": "Al Seeb",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:al ittihad": {
+      "name": "Al Ittihad",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:tishreen": {
+      "name": "Tishreen",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:armée": {
+      "name": "Armée",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:ac douane": {
+      "name": "AC Douane",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:fenerbahçe": {
+      "name": "Fenerbahçe",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:24 erzincanspor": {
+      "name": "24 Erzincanspor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:fc porto b": {
+      "name": "FC Porto B",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:sporting cp b": {
+      "name": "Sporting CP B",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:ghazl el mehalla": {
+      "name": "Ghazl El Mehalla",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:el mokawloon": {
+      "name": "El Mokawloon",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:national bank of egypt": {
+      "name": "National Bank of Egypt",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:olympic el qanah": {
+      "name": "Olympic El Qanah",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:sc braga": {
+      "name": "SC Braga",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:academico viseu": {
+      "name": "Academico Viseu",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:cr belouizdad": {
+      "name": "CR Belouizdad",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:js kabylie": {
+      "name": "JS Kabylie",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:charlton athletic u21": {
+      "name": "Charlton Athletic U21",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:stoke city u21": {
+      "name": "Stoke City U21",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:west ham united u21": {
+      "name": "West Ham United U21",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:millwall u21": {
+      "name": "Millwall U21",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:barnet": {
+      "name": "Barnet",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:leicester": {
+      "name": "Leicester",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:luton": {
+      "name": "Luton",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:crystal palace u21": {
+      "name": "Crystal Palace U21",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:notts county": {
+      "name": "Notts County",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:blackpool": {
+      "name": "Blackpool",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:wycombe": {
+      "name": "Wycombe",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:arsenal u21": {
+      "name": "Arsenal U21",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:mansfield town": {
+      "name": "Mansfield Town",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:leyton orient": {
+      "name": "Leyton Orient",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:caernarfon town": {
+      "name": "Caernarfon Town",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:haverfordwest county afc": {
+      "name": "Haverfordwest County AFC",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:celtic ii": {
+      "name": "Celtic II",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:gretna 2008": {
+      "name": "Gretna 2008",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:taunton town": {
+      "name": "Taunton Town",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:frome town": {
+      "name": "Frome Town",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:inter": {
+      "name": "Inter",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:lazio": {
+      "name": "Lazio",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:sporting cp": {
+      "name": "Sporting CP",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:estoril": {
+      "name": "Estoril",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:américa w": {
+      "name": "América W",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:monterrey w": {
+      "name": "Monterrey W",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:persepam madura utd": {
+      "name": "Persepam Madura Utd",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:persita": {
+      "name": "Persita",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:machida zelvia": {
+      "name": "Machida Zelvia",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:kashiwa reysol": {
+      "name": "Kashiwa Reysol",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:sanfrecce hiroshima": {
+      "name": "Sanfrecce Hiroshima",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:gamba osaka": {
+      "name": "Gamba Osaka",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    }
+  },
+  "processedMatchIds": [
+    "basketball-515764",
+    "basketball-515765",
+    "basketball-515766",
+    "basketball-515768",
+    "basketball-515769",
+    "basketball-519927",
+    "basketball-519928",
+    "basketball-519929",
+    "basketball-528070",
+    "basketball-528078",
+    "basketball-528081",
+    "basketball-528085",
+    "basketball-528093",
+    "basketball-528094",
+    "basketball-528095",
+    "basketball-528096",
+    "basketball-528097",
+    "basketball-528098",
+    "basketball-528099",
+    "basketball-531144",
+    "basketball-531154",
+    "basketball-531155",
+    "basketball-531156",
+    "basketball-533463",
+    "basketball-533466",
+    "basketball-538770",
+    "basketball-538805",
+    "basketball-539116",
+    "basketball-519930",
+    "basketball-519931",
+    "basketball-525784",
+    "basketball-528080",
+    "basketball-528086",
+    "basketball-528100",
+    "basketball-531152",
+    "basketball-533464",
+    "basketball-538774",
+    "basketball-538806",
+    "basketball-515761",
+    "basketball-515763",
+    "basketball-515767",
+    "basketball-519932",
+    "basketball-519933",
+    "basketball-519934",
+    "basketball-528075",
+    "basketball-528076",
+    "basketball-528077",
+    "basketball-528101",
+    "basketball-528102",
+    "basketball-529524",
+    "basketball-533465",
+    "basketball-533467",
+    "basketball-538605",
+    "basketball-515771",
+    "basketball-528084",
+    "basketball-528103",
+    "basketball-539117",
+    "basketball-519935",
+    "basketball-519936",
+    "basketball-501274",
+    "basketball-502534",
+    "basketball-512148",
+    "basketball-534687",
+    "basketball-534688",
+    "basketball-534689",
+    "basketball-534690",
+    "basketball-534691",
+    "basketball-534692",
+    "basketball-522758",
+    "basketball-522759",
+    "basketball-523593",
+    "basketball-532616",
+    "basketball-535721",
+    "basketball-512811",
+    "basketball-525748",
+    "basketball-534400",
+    "basketball-535722",
+    "basketball-539099",
+    "basketball-524157",
+    "basketball-534401",
+    "basketball-502911",
+    "basketball-509047",
+    "basketball-509051",
+    "basketball-513517",
+    "basketball-523160",
+    "basketball-523206",
+    "basketball-523836",
+    "basketball-523970",
+    "basketball-531167",
+    "basketball-531170",
+    "basketball-538807",
+    "basketball-523927",
+    "basketball-502916",
+    "basketball-513518",
+    "basketball-522480",
+    "basketball-522485",
+    "basketball-522486",
+    "basketball-522482",
+    "basketball-502843",
+    "basketball-502915",
+    "basketball-503239",
+    "basketball-503242",
+    "basketball-503622",
+    "basketball-503624",
+    "basketball-506255",
+    "basketball-508762",
+    "basketball-509048",
+    "basketball-509049",
+    "basketball-510859",
+    "basketball-512812",
+    "basketball-512813",
+    "basketball-515786",
+    "basketball-521705",
+    "basketball-521706",
+    "basketball-521846",
+    "basketball-522483",
+    "basketball-525355",
+    "basketball-528104",
+    "basketball-528105",
+    "basketball-528106",
+    "basketball-531157",
+    "basketball-531159",
+    "basketball-531166",
+    "basketball-531175",
+    "basketball-531176",
+    "basketball-533469",
+    "basketball-533470",
+    "basketball-533471",
+    "basketball-534402",
+    "basketball-538808",
+    "basketball-503251",
+    "basketball-503279",
+    "basketball-506212",
+    "basketball-502257",
+    "basketball-502258",
+    "basketball-502259",
+    "basketball-503616",
+    "basketball-503619",
+    "basketball-503628",
+    "basketball-505478",
+    "basketball-505480",
+    "basketball-505485",
+    "basketball-509046",
+    "basketball-510858",
+    "basketball-521026",
+    "basketball-523211",
+    "basketball-523332",
+    "basketball-528107",
+    "basketball-528108",
+    "basketball-528109",
+    "basketball-528110",
+    "basketball-528111",
+    "basketball-528112",
+    "basketball-528113",
+    "basketball-528124",
+    "basketball-531160",
+    "basketball-531161",
+    "basketball-531162",
+    "basketball-531165",
+    "basketball-531169",
+    "basketball-531171",
+    "basketball-531173",
+    "basketball-531177",
+    "basketball-533472",
+    "basketball-533473",
+    "basketball-533474",
+    "basketball-502260",
+    "basketball-502261",
+    "basketball-503283",
+    "basketball-505483",
+    "basketball-523231",
+    "basketball-529441",
+    "basketball-538809",
+    "basketball-508763",
+    "basketball-503276",
+    "basketball-503286",
+    "basketball-506483",
+    "basketball-506486",
+    "basketball-506487",
+    "basketball-506489",
+    "basketball-506490",
+    "basketball-506492",
+    "basketball-508764",
+    "basketball-508765",
+    "basketball-509050",
+    "basketball-515789",
+    "basketball-518264",
+    "basketball-528114",
+    "basketball-528115",
+    "basketball-528116",
+    "basketball-528117",
+    "basketball-531174",
+    "basketball-533475",
+    "basketball-533476",
+    "basketball-501713",
+    "basketball-501714",
+    "basketball-503621",
+    "basketball-506484",
+    "basketball-506485",
+    "basketball-506488",
+    "basketball-506491",
+    "basketball-508766",
+    "basketball-538810",
+    "basketball-505479",
+    "basketball-503626",
+    "basketball-505481",
+    "basketball-505482",
+    "basketball-515791",
+    "basketball-528118",
+    "basketball-528119",
+    "basketball-528120",
+    "basketball-528121",
+    "basketball-528122",
+    "basketball-531158",
+    "basketball-531163",
+    "basketball-531178",
+    "basketball-533477",
+    "basketball-515776",
+    "basketball-515778",
+    "basketball-515785",
+    "basketball-528126",
+    "basketball-528127",
+    "basketball-528128",
+    "basketball-528129",
+    "basketball-528130",
+    "basketball-528131",
+    "basketball-531180",
+    "basketball-533478",
+    "basketball-538811",
+    "basketball-528136",
+    "basketball-531168",
+    "basketball-531172",
+    "basketball-539168",
+    "basketball-538775",
+    "basketball-518883",
+    "basketball-515775",
+    "basketball-515781",
+    "basketball-515782",
+    "basketball-515784",
+    "basketball-515794",
+    "basketball-528133",
+    "basketball-528134",
+    "basketball-528137",
+    "basketball-528138",
+    "basketball-528139",
+    "basketball-528140",
+    "basketball-528141",
+    "basketball-531181",
+    "basketball-533479",
+    "basketball-528142",
+    "basketball-538812",
+    "basketball-515774",
+    "basketball-515787",
+    "basketball-515788",
+    "basketball-515790",
+    "basketball-515793",
+    "basketball-519937",
+    "basketball-525786",
+    "basketball-525788",
+    "basketball-528135",
+    "basketball-528143",
+    "basketball-528144",
+    "basketball-528145",
+    "basketball-528147",
+    "basketball-528148",
+    "basketball-528149",
+    "basketball-528150",
+    "basketball-528151",
+    "basketball-528152",
+    "basketball-528153",
+    "basketball-531164",
+    "basketball-531179",
+    "basketball-533480",
+    "basketball-515777",
+    "basketball-515780",
+    "basketball-525789",
+    "basketball-538776",
+    "basketball-515792",
+    "basketball-515795",
+    "basketball-519938",
+    "basketball-528154",
+    "basketball-528155",
+    "basketball-528156",
+    "basketball-528158",
+    "basketball-528159",
+    "basketball-538813",
+    "basketball-525787",
+    "basketball-515783",
+    "basketball-528160",
+    "basketball-528161",
+    "basketball-528162",
+    "basketball-528123",
+    "basketball-528125",
+    "basketball-528163",
+    "basketball-528164",
+    "basketball-515779",
+    "basketball-528132",
+    "basketball-528165",
+    "basketball-528166",
+    "basketball-528167",
+    "basketball-528168",
+    "basketball-519939",
+    "basketball-528169",
+    "basketball-502535",
+    "basketball-501275",
+    "football-1647152",
+    "football-1659616",
+    "football-1622890",
+    "football-1622891",
+    "football-1622892",
+    "football-1640244",
+    "football-1640245",
+    "football-1640246",
+    "football-1633975",
+    "football-1651175",
+    "football-1651176",
+    "football-1598116",
+    "football-1598783",
+    "football-1598789",
+    "football-1598791",
+    "football-1633976",
+    "football-1644987",
+    "football-1642228",
+    "football-1654408",
+    "football-1598117",
+    "football-1622893",
+    "football-1622894",
+    "football-1604099",
+    "football-1604103",
+    "football-1654475",
+    "football-1607492",
+    "football-1619216",
+    "football-1619217",
+    "football-1619218",
+    "football-1635377",
+    "football-1635378",
+    "football-1635379",
+    "football-1653308",
+    "football-1653310",
+    "football-1657935",
+    "football-1657936",
+    "football-1657937",
+    "football-1657938",
+    "football-1657939",
+    "football-1657940",
+    "football-1654476",
+    "football-1654406",
+    "football-1642229",
+    "football-1653309",
+    "football-1660705",
+    "football-1652101",
+    "football-1598784",
+    "football-1598785",
+    "football-1598786",
+    "football-1598787",
+    "football-1598788",
+    "football-1598790",
+    "football-1598792",
+    "football-1601961",
+    "football-1612309",
+    "football-1612310",
+    "football-1654395",
+    "football-1604105",
+    "football-1654398",
+    "football-1654477",
+    "football-1645675",
+    "football-1660232",
+    "football-1654401",
+    "football-1576568",
+    "football-1612311",
+    "football-1612312",
+    "football-1575574",
+    "football-1611477",
+    "football-1627137",
+    "football-1627143",
+    "football-1652069",
+    "football-1652075",
+    "football-1652077",
+    "football-1652083",
+    "football-1564324",
+    "football-1576031",
+    "football-1578845",
+    "football-1597429",
+    "football-1643514",
+    "football-1575580",
+    "football-1657653",
+    "football-1622896",
+    "football-1655916",
+    "football-1655917"
+  ]
 }
