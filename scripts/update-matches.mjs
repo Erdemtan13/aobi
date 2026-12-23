@@ -12,6 +12,10 @@
 // Quota math (free tier = 100 requests/day per sport API):
 //   default schedule every 2 hours = 12 runs/day x 3 dates = 36 calls/day
 //   per enabled sport. Comfortably under the limit.
+//   One-time bootstrap: the first run for a sport also fetches the past
+//   45 days of results (44 extra calls that day, still under 100) so team
+//   ratings start from real form instead of every team at 1500 — without
+//   it, every match would price identically until results trickled in.
 //
 // Usage:
 //   API_SPORTS_KEY=xxxx node scripts/update-matches.mjs
@@ -38,6 +42,8 @@ const mock = args.includes('--mock');
 const daysArg = args.indexOf('--days');
 const DAYS = Math.max(1, Math.min(14,
   Number(daysArg >= 0 ? args[daysArg + 1] : process.env.AOBI_DAYS ?? 3) || 3));
+const BOOTSTRAP_DAYS = Math.max(0, Math.min(60,
+  Number(process.env.AOBI_BOOTSTRAP_DAYS ?? 45) || 0));
 
 async function readJson(path, fallback) {
   try {
@@ -51,6 +57,15 @@ async function writeJsonAtomic(path, value) {
   const tmp = `${path}.tmp`;
   await writeFile(tmp, `${JSON.stringify(value, null, 2)}\n`);
   await rename(tmp, path);
+}
+
+function pastDateStrings(daysBack) {
+  // Dates from daysBack ago up to 2 days ago (yesterday is in the normal fetch).
+  const out = [];
+  for (let i = daysBack; i >= 2; i--) {
+    out.push(new Date(Date.now() - i * 86400000).toISOString().slice(0, 10));
+  }
+  return out;
 }
 
 function dateStrings(count) {
@@ -143,6 +158,37 @@ async function main() {
       process.exit(2);
     }
     const dates = dateStrings(DAYS);
+
+    // One-time ratings bootstrap per sport: learn Elo + model from the
+    // past BOOTSTRAP_DAYS of finished results before pricing anything,
+    // so odds differ per match from the very first real run.
+    ratings.bootstrap = ratings.bootstrap ?? {};
+    for (const [sport, cfg] of enabled) {
+      const knownTeams = Object.values(ratings.teams)
+        .filter((t) => t.sport === sport).length;
+      const lastBootstrap = Date.parse(ratings.bootstrap[sport] ?? '');
+      const bootstrapDue = BOOTSTRAP_DAYS > 0 && knownTeams < 60
+        && (Number.isNaN(lastBootstrap)
+          || Date.now() - lastBootstrap > 30 * 86400000);
+      if (!bootstrapDue) continue;
+      const history = [];
+      let bootstrapFailures = 0;
+      for (const date of pastDateStrings(BOOTSTRAP_DAYS)) {
+        callsUsed += 1;
+        try {
+          history.push(...await fetchSportDay(sport, cfg, date, key));
+        } catch (err) {
+          bootstrapFailures += 1;
+          console.error(`${sport} bootstrap ${date}: FAILED (${err.message})`);
+        }
+      }
+      history.sort((a, b) => String(a.kickoff).localeCompare(String(b.kickoff)));
+      const learned = learnFromMatches(ratings, model, history, sports);
+      ratings.bootstrap[sport] = new Date().toISOString();
+      console.log(`${sport} bootstrap: learned from ${learned} past matches `
+        + `(${history.length} fetched, ${bootstrapFailures} failed days).`);
+    }
+
     const fresh = [];
     const failedSports = new Set();
     let successes = 0;
