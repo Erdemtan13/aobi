@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:34:27.321Z",
+  "generatedAt": "2026-12-23T11:41:05.631Z",
   "source": "api-sports",
   "note": "Real fixtures from API-SPORTS. Odds calculated by the Aobi model. Fake money only.",
   "callsUsed": 6,
@@ -9242,8 +9242,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/3081.png"
       },
       "score": {
-        "home": 86,
-        "away": 84
+        "home": 94,
+        "away": 94
       },
       "result": null,
       "probabilities": null,
@@ -9265,8 +9265,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/1112.png"
       },
       "score": {
-        "home": 54,
-        "away": 50
+        "home": 65,
+        "away": 54
       },
       "result": null,
       "probabilities": null,
@@ -9329,7 +9329,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "result": null,
       "probabilities": null,
@@ -9352,7 +9352,7 @@
       },
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       },
       "result": null,
       "probabilities": null,
@@ -9397,8 +9397,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/73.png"
       },
       "score": {
-        "home": 67,
-        "away": 66
+        "home": 73,
+        "away": 71
       },
       "result": null,
       "probabilities": null,
@@ -9512,8 +9512,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/3725.png"
       },
       "score": {
-        "home": 39,
-        "away": 20
+        "home": 54,
+        "away": 26
       },
       "result": null,
       "probabilities": null,
@@ -9582,7 +9582,7 @@
       },
       "score": {
         "home": 22,
-        "away": 22
+        "away": 25
       },
       "result": null,
       "probabilities": null,
@@ -9604,8 +9604,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/749.png"
       },
       "score": {
-        "home": 19,
-        "away": 20
+        "home": 25,
+        "away": 29
       },
       "result": null,
       "probabilities": null,
@@ -9627,8 +9627,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/6697.png"
       },
       "score": {
-        "home": 5,
-        "away": 0
+        "home": 16,
+        "away": 15
       },
       "result": null,
       "probabilities": null,
@@ -9650,8 +9650,8 @@
         "logo": "https://media.api-sports.io/basketball/teams/2578.png"
       },
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 6,
+        "away": 5
       },
       "result": null,
       "probabilities": null,
@@ -9719,7 +9719,7 @@
         "logo": "https://media.api-sports.io/football/teams/2706.png"
       },
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "result": null,
@@ -9755,7 +9755,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Guangzhou",
         "logo": "https://media.api-sports.io/basketball/teams/426.png"
@@ -9764,25 +9764,13 @@
         "name": "Zhejiang Guangsha",
         "logo": "https://media.api-sports.io/basketball/teams/440.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 7,
+        "away": 6
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "basketball-522761",
@@ -9790,7 +9778,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Liaoning",
         "logo": "https://media.api-sports.io/basketball/teams/429.png"
@@ -9799,25 +9787,13 @@
         "name": "Fujian",
         "logo": "https://media.api-sports.io/basketball/teams/424.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 6,
+        "away": 7
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "basketball-522762",
@@ -9825,7 +9801,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Nanjing Tongxi",
         "logo": "https://media.api-sports.io/basketball/teams/430.png"
@@ -9834,25 +9810,13 @@
         "name": "Shanxi Zhongyu",
         "logo": "https://media.api-sports.io/basketball/teams/434.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 2,
+        "away": 0
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "basketball-522763",
@@ -9860,7 +9824,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Ningbo Rockets",
         "logo": "https://media.api-sports.io/basketball/teams/3187.png"
@@ -9869,25 +9833,13 @@
         "name": "Zhejiang Chouzhou",
         "logo": "https://media.api-sports.io/basketball/teams/439.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 5,
+        "away": 9
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "basketball-522764",
@@ -9895,7 +9847,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Shanghai",
         "logo": "https://media.api-sports.io/basketball/teams/433.png"
@@ -9904,25 +9856,13 @@
         "name": "Sichuan",
         "logo": "https://media.api-sports.io/basketball/teams/436.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 12,
+        "away": 5
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "basketball-522765",
@@ -9930,7 +9870,7 @@
       "league": "CBA",
       "leagueLogo": "https://media.api-sports.io/basketball/leagues/31.png",
       "kickoff": "2026-12-23T11:35:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "name": "Tianjin",
         "logo": "https://media.api-sports.io/basketball/teams/437.png"
@@ -9939,25 +9879,13 @@
         "name": "Shenzhen",
         "logo": "https://media.api-sports.io/basketball/teams/435.png"
       },
-      "score": null,
-      "result": null,
-      "probabilities": {
-        "home": 0.6103,
-        "draw": 0,
-        "away": 0.3897
+      "score": {
+        "home": 2,
+        "away": 9
       },
-      "odds": {
-        "home": {
-          "label": "4-7",
-          "multiplier": 0.5714285714285714,
-          "probability": 0.6103
-        },
-        "away": {
-          "label": "11-8",
-          "multiplier": 1.375,
-          "probability": 0.3897
-        }
-      }
+      "result": null,
+      "probabilities": null,
+      "odds": null
     },
     {
       "id": "football-1649622",
