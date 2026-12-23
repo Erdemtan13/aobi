@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aobi — fake-money sports betting</title>
+<meta name="description" content="Aobi is a sports betting game with virtual Aobi coins (A$). 100% fake money, no real gambling.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="coin">A$</span> AOBI</div>
+  <div class="wallet" id="wallet" title="Nominal rate: A$10 = $1, display only"></div>
+</header>
+
+<div class="banner">
+  100% fake money. Aobi coins (A$) cannot be bought, sold or cashed out — this is not gambling.
+  <span id="data-note" class="data-note"></span>
+</div>
+
+<nav class="tabs" role="tablist">
+  <button data-view="matches" class="tab active">Matches</button>
+  <button data-view="bets" class="tab">My Bets <span id="bets-badge" class="badge" hidden></span></button>
+  <button data-view="coins" class="tab">Aobi Coins</button>
+  <button data-view="stats" class="tab">Stats</button>
+</nav>
+
+<main>
+  <section id="view-matches" class="view">
+    <div class="toolbar">
+      <div id="sport-filters" class="filters"></div>
+      <button id="refresh" class="ghost">Refresh</button>
+    </div>
+    <div id="matches" class="matches"></div>
+    <p id="matches-empty" class="empty" hidden>No upcoming matches in the data yet. Run the GitHub Action (or wait for the next scheduled update).</p>
+  </section>
+
+  <section id="view-bets" class="view" hidden>
+    <div id="bets" class="bets"></div>
+    <p id="bets-empty" class="empty" hidden>No bets yet. Pick some odds on the Matches tab.</p>
+  </section>
+
+  <section id="view-coins" class="view" hidden>
+    <div class="coins-head">
+      <h2>Aobi Coins</h2>
+      <p>No free refills — earn coins by completing tasks. Nominal rate: <strong>A$10 = $1</strong> (display only; coins have no real-world value).</p>
+    </div>
+    <div id="tasks" class="tasks"></div>
+  </section>
+
+  <section id="view-stats" class="view" hidden>
+    <div id="stats" class="stats"></div>
+    <button id="reset" class="ghost danger">Reset my Aobi data</button>
+  </section>
+</main>
+
+<aside id="slip" class="slip" hidden>
+  <div class="slip-head">
+    <strong>Bet slip</strong>
+    <button id="slip-clear" class="ghost">Clear</button>
+  </div>
+  <div id="slip-legs"></div>
+  <div class="slip-mode" id="slip-mode" hidden>
+    <label><input type="radio" name="mode" value="combined" checked> Combined bet</label>
+    <label><input type="radio" name="mode" value="singles"> Singles (stake each)</label>
+  </div>
+  <div class="chips">
+    <button data-chip="10">A$10</button>
+    <button data-chip="50">A$50</button>
+    <button data-chip="100">A$100</button>
+    <button data-chip="250">A$250</button>
+    <button data-chip="all">All-in</button>
+  </div>
+  <label class="stake-row">Stake
+    <input id="stake" type="number" min="1" step="1" value="50" inputmode="numeric">
+  </label>
+  <div id="slip-summary" class="slip-summary"></div>
+  <button id="place-bet" class="place">Place bet</button>
+  <div id="slip-error" class="error" role="alert"></div>
+</aside>
+
+<footer>
+  Odds by the Aobi model from API-SPORTS fixtures. Betting locks at kickoff.
+  Postponed/cancelled matches void the leg (stake refunded if the whole bet voids).
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

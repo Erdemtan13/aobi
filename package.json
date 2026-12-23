@@ -1,0 +1,1 @@
+{"description":"Aobi - fake-money sports betting game. Virtual Aobi coins (A$) only, no real gambling.","engines":{"node":">=20"},"name":"aobi","private":true,"scripts":{"mock":"node scripts/update-matches.mjs --mock","test":"node scripts/test.mjs","update":"node scripts/update-matches.mjs"},"type":"module","version":"1.0.0"}

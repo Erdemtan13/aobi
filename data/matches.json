@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-12-23T11:17:50.521Z",
+  "source": "mock-sample",
+  "note": "FICTIONAL SAMPLE DATA from --mock mode. Run the GitHub Action with a real API_SPORTS_KEY to replace it.",
+  "callsUsed": 0,
+  "matches": [
+    {
+      "id": "mock-football-0",
+      "sport": "football",
+      "league": "Sample League",
+      "kickoff": "2026-12-22T15:17:50.507Z",
+      "status": "finished",
+      "home": {
+        "name": "Athletic Demo",
+        "logo": null
+      },
+      "away": {
+        "name": "Northgate United",
+        "logo": null
+      },
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "result": "home",
+      "probabilities": null,
+      "odds": null
+    },
+    {
+      "id": "mock-football-1",
+      "sport": "football",
+      "league": "Sample League",
+      "kickoff": "2026-12-23T16:17:50.507Z",
+      "status": "scheduled",
+      "home": {
+        "name": "Harbor City",
+        "logo": null
+      },
+      "away": {
+        "name": "Real Example",
+        "logo": null
+      },
+      "score": null,
+      "result": null,
+      "probabilities": {
+        "home": 0.5517,
+        "draw": 0.2308,
+        "away": 0.2176
+      },
+      "odds": {
+        "home": {
+          "label": "8-11",
+          "multiplier": 0.7272727272727273,
+          "probability": 0.5517
+        },
+        "away": {
+          "label": "10-3",
+          "multiplier": 3.3333333333333335,
+          "probability": 0.2176
+        },
+        "draw": {
+          "label": "3-1",
+          "multiplier": 3,
+          "probability": 0.2308
+        }
+      }
+    },
+    {
+      "id": "mock-basketball-1",
+      "sport": "basketball",
+      "league": "Sample Hoops",
+      "kickoff": "2026-12-23T18:17:50.507Z",
+      "status": "scheduled",
+      "home": {
+        "name": "Metro Giants",
+        "logo": null
+      },
+      "away": {
+        "name": "Bay City Waves",
+        "logo": null
+      },
+      "score": null,
+      "result": null,
+      "probabilities": {
+        "home": 0.6641,
+        "draw": 0,
+        "away": 0.3359
+      },
+      "odds": {
+        "home": {
+          "label": "4-9",
+          "multiplier": 0.4444444444444444,
+          "probability": 0.6641
+        },
+        "away": {
+          "label": "7-4",
+          "multiplier": 1.75,
+          "probability": 0.3359
+        }
+      }
+    },
+    {
+      "id": "mock-football-2",
+      "sport": "football",
+      "league": "Sample League",
+      "kickoff": "2026-12-23T20:17:50.507Z",
+      "status": "scheduled",
+      "home": {
+        "name": "Northgate United",
+        "logo": null
+      },
+      "away": {
+        "name": "Athletic Demo",
+        "logo": null
+      },
+      "score": null,
+      "result": null,
+      "probabilities": {
+        "home": 0.5143,
+        "draw": 0.2389,
+        "away": 0.2468
+      },
+      "odds": {
+        "home": {
+          "label": "5-6",
+          "multiplier": 0.8333333333333334,
+          "probability": 0.5143
+        },
+        "away": {
+          "label": "11-4",
+          "multiplier": 2.75,
+          "probability": 0.2468
+        },
+        "draw": {
+          "label": "3-1",
+          "multiplier": 3,
+          "probability": 0.2389
+        }
+      }
+    },
+    {
+      "id": "mock-basketball-2",
+      "sport": "basketball",
+      "league": "Sample Hoops",
+      "kickoff": "2026-12-24T13:17:50.507Z",
+      "status": "scheduled",
+      "home": {
+        "name": "Capital Kings",
+        "logo": null
+      },
+      "away": {
+        "name": "Metro Giants",
+        "logo": null
+      },
+      "score": null,
+      "result": null,
+      "probabilities": {
+        "home": 0.4264,
+        "draw": 0,
+        "away": 0.5736
+      },
+      "odds": {
+        "home": {
+          "label": "5-4",
+          "multiplier": 1.25,
+          "probability": 0.4264
+        },
+        "away": {
+          "label": "2-3",
+          "multiplier": 0.6666666666666666,
+          "probability": 0.5736
+        }
+      }
+    },
+    {
+      "id": "mock-football-3",
+      "sport": "football",
+      "league": "Sample Cup",
+      "kickoff": "2026-12-24T16:17:50.507Z",
+      "status": "scheduled",
+      "home": {
+        "name": "FC Placeholder",
+        "logo": null
+      },
+      "away": {
+        "name": "Harbor City",
+        "logo": null
+      },
+      "score": null,
+      "result": null,
+      "probabilities": {
+        "home": 0.2603,
+        "draw": 0.2482,
+        "away": 0.4914
+      },
+      "odds": {
+        "home": {
+          "label": "5-2",
+          "multiplier": 2.5,
+          "probability": 0.2603
+        },
+        "away": {
+          "label": "10-11",
+          "multiplier": 0.9090909090909091,
+          "probability": 0.4914
+        },
+        "draw": {
+          "label": "11-4",
+          "multiplier": 2.75,
+          "probability": 0.2482
+        }
+      }
+    }
+  ]
+}
