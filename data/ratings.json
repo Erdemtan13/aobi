@@ -4656,6 +4656,2556 @@
       "sport": "football",
       "rating": 1511,
       "played": 1
+    },
+    "baseball:jalisco": {
+      "name": "Jalisco",
+      "sport": "baseball",
+      "rating": 1499.7,
+      "played": 2
+    },
+    "baseball:mazatlan": {
+      "name": "Mazatlan",
+      "sport": "baseball",
+      "rating": 1500.3,
+      "played": 2
+    },
+    "baseball:tomateros": {
+      "name": "Tomateros",
+      "sport": "baseball",
+      "rating": 1499,
+      "played": 2
+    },
+    "baseball:jaguares de nayarit": {
+      "name": "Jaguares de Nayarit",
+      "sport": "baseball",
+      "rating": 1501,
+      "played": 2
+    },
+    "baseball:yaquis de obregon": {
+      "name": "Yaquis de Obregon",
+      "sport": "baseball",
+      "rating": 1499.7,
+      "played": 2
+    },
+    "baseball:caneros mochis": {
+      "name": "Caneros Mochis",
+      "sport": "baseball",
+      "rating": 1500.3,
+      "played": 2
+    },
+    "baseball:algodoneros": {
+      "name": "Algodoneros",
+      "sport": "baseball",
+      "rating": 1499.7,
+      "played": 2
+    },
+    "baseball:mayos de navojoa": {
+      "name": "Mayos de Navojoa",
+      "sport": "baseball",
+      "rating": 1500.3,
+      "played": 2
+    },
+    "baseball:hermosillo": {
+      "name": "Hermosillo",
+      "sport": "baseball",
+      "rating": 1515,
+      "played": 2
+    },
+    "baseball:aguilas de mexicali": {
+      "name": "Aguilas de Mexicali",
+      "sport": "baseball",
+      "rating": 1485,
+      "played": 2
+    },
+    "baseball:las tunas": {
+      "name": "Las Tunas",
+      "sport": "baseball",
+      "rating": 1491.7,
+      "played": 1
+    },
+    "baseball:industriales": {
+      "name": "Industriales",
+      "sport": "baseball",
+      "rating": 1508.3,
+      "played": 1
+    },
+    "baseball:san juan": {
+      "name": "San Juan",
+      "sport": "baseball",
+      "rating": 1499.7,
+      "played": 2
+    },
+    "baseball:indios de mayaguez": {
+      "name": "Indios de Mayaguez",
+      "sport": "baseball",
+      "rating": 1500.3,
+      "played": 2
+    },
+    "baseball:gigantes del cibao": {
+      "name": "Gigantes del Cibao",
+      "sport": "baseball",
+      "rating": 1491.7,
+      "played": 1
+    },
+    "baseball:estrellas orientales": {
+      "name": "Estrellas Orientales",
+      "sport": "baseball",
+      "rating": 1508.3,
+      "played": 1
+    },
+    "baseball:aragua": {
+      "name": "Aragua",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:anzoategui": {
+      "name": "Anzoategui",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:la guaira": {
+      "name": "La Guaira",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:caracas": {
+      "name": "Caracas",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:lara": {
+      "name": "Lara",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:margarita": {
+      "name": "Margarita",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:magallanes": {
+      "name": "Magallanes",
+      "sport": "baseball",
+      "rating": 1491.7,
+      "played": 1
+    },
+    "baseball:zulia": {
+      "name": "Zulia",
+      "sport": "baseball",
+      "rating": 1508.3,
+      "played": 1
+    },
+    "baseball:toros del este": {
+      "name": "Toros del Este",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:aguilas cibaenas": {
+      "name": "Aguilas Cibaenas",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:tigres del licey": {
+      "name": "Tigres del Licey",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:leones del escogido": {
+      "name": "Leones del Escogido",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:criollos caguas": {
+      "name": "Criollos Caguas",
+      "sport": "baseball",
+      "rating": 1491.7,
+      "played": 1
+    },
+    "baseball:cangrejeros": {
+      "name": "Cangrejeros",
+      "sport": "baseball",
+      "rating": 1508.3,
+      "played": 1
+    },
+    "baseball:leones de ponce": {
+      "name": "Leones de Ponce",
+      "sport": "baseball",
+      "rating": 1491.7,
+      "played": 1
+    },
+    "baseball:gigantes de carolina": {
+      "name": "Gigantes de Carolina",
+      "sport": "baseball",
+      "rating": 1508.3,
+      "played": 1
+    },
+    "baseball:caimanes": {
+      "name": "Caimanes",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:leones": {
+      "name": "Leones",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "baseball:vaqueros": {
+      "name": "Vaqueros",
+      "sport": "baseball",
+      "rating": 1507.7,
+      "played": 1
+    },
+    "baseball:toros": {
+      "name": "Toros",
+      "sport": "baseball",
+      "rating": 1492.3,
+      "played": 1
+    },
+    "handball:luch w": {
+      "name": "Luch W",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:rostov-don w": {
+      "name": "Rostov-Don W",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:sonderjyske": {
+      "name": "Sonderjyske",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:fredericia": {
+      "name": "Fredericia",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:ribe-esbjerg": {
+      "name": "Ribe-Esbjerg",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:skjern": {
+      "name": "Skjern",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:vasteras w": {
+      "name": "Vasteras W",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:boden w": {
+      "name": "Boden W",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:eisenach": {
+      "name": "Eisenach",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:hsg wetzlar": {
+      "name": "HSG Wetzlar",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:hamburg": {
+      "name": "Hamburg",
+      "sport": "handball",
+      "rating": 1499.1,
+      "played": 1
+    },
+    "handball:hannover-burgdorf": {
+      "name": "Hannover-Burgdorf",
+      "sport": "handball",
+      "rating": 1500.9,
+      "played": 1
+    },
+    "handball:erlangen": {
+      "name": "Erlangen",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:sc magdeburg": {
+      "name": "SC Magdeburg",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:hagen": {
+      "name": "Hagen",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:ludwigshafen": {
+      "name": "Ludwigshafen",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:ringsted": {
+      "name": "Ringsted",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:holstebro": {
+      "name": "Holstebro",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:gog": {
+      "name": "GOG",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:nordsjaelland": {
+      "name": "Nordsjaelland",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:aalborg": {
+      "name": "Aalborg",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:skive": {
+      "name": "Skive",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:kolding": {
+      "name": "Kolding",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:mors": {
+      "name": "Mors",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:skara w": {
+      "name": "Skara W",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:h 65 hoor w": {
+      "name": "H 65 Hoor W",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:skuru w": {
+      "name": "Skuru W",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:hallby w": {
+      "name": "Hallby W",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:redbergslids": {
+      "name": "Redbergslids",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:torslanda": {
+      "name": "Torslanda",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:torrelavega": {
+      "name": "Torrelavega",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:barcelona": {
+      "name": "Barcelona",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:ferndorf": {
+      "name": "Ferndorf",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:essen": {
+      "name": "Essen",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:horneo alicante": {
+      "name": "Horneo Alicante",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:la rioja": {
+      "name": "La Rioja",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:kiel": {
+      "name": "Kiel",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:goppingen": {
+      "name": "Goppingen",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:gummersbach": {
+      "name": "Gummersbach",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:fuchse berlin": {
+      "name": "Fuchse Berlin",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:potsdam": {
+      "name": "Potsdam",
+      "sport": "handball",
+      "rating": 1499.1,
+      "played": 1
+    },
+    "handball:hamm-westfalen": {
+      "name": "Hamm-Westfalen",
+      "sport": "handball",
+      "rating": 1500.9,
+      "played": 1
+    },
+    "handball:cherbourg": {
+      "name": "Cherbourg",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:creteil": {
+      "name": "Creteil",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:istres": {
+      "name": "Istres",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:dijon": {
+      "name": "Dijon",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:dunkerque": {
+      "name": "Dunkerque",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:saran": {
+      "name": "Saran",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:st. raphael": {
+      "name": "St. Raphael",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:montpellier": {
+      "name": "Montpellier",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:toulouse": {
+      "name": "Toulouse",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:chambery savoie": {
+      "name": "Chambery Savoie",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:villa de aranda": {
+      "name": "Villa de Aranda",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:granollers": {
+      "name": "Granollers",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:skanderborg agf": {
+      "name": "Skanderborg AGF",
+      "sport": "handball",
+      "rating": 1499.1,
+      "played": 1
+    },
+    "handball:bjerringbro/silkeborg": {
+      "name": "Bjerringbro/Silkeborg",
+      "sport": "handball",
+      "rating": 1500.9,
+      "played": 1
+    },
+    "handball:pontault": {
+      "name": "Pontault",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:massy essonne": {
+      "name": "Massy Essonne",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:valence": {
+      "name": "Valence",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:val d&apos;oise": {
+      "name": "Val d&apos;Oise",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:besancon": {
+      "name": "Besancon",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:sarrebourg": {
+      "name": "Sarrebourg",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:cournon d&apos;auvergne": {
+      "name": "Cournon d&apos;Auvergne",
+      "sport": "handball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "handball:ivry": {
+      "name": "Ivry",
+      "sport": "handball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "handball:nantes": {
+      "name": "Nantes",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:limoges": {
+      "name": "Limoges",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:tremblay": {
+      "name": "Tremblay",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:provence aix": {
+      "name": "Provence Aix",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "handball:cassano": {
+      "name": "Cassano",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:albatro": {
+      "name": "Albatro",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "hockey:florida panthers": {
+      "name": "Florida Panthers",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:st. louis blues": {
+      "name": "St. Louis Blues",
+      "sport": "hockey",
+      "rating": 1521.1,
+      "played": 2
+    },
+    "hockey:philadelphia flyers": {
+      "name": "Philadelphia Flyers",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:columbus blue jackets": {
+      "name": "Columbus Blue Jackets",
+      "sport": "hockey",
+      "rating": 1519.7,
+      "played": 2
+    },
+    "hockey:rochester americans": {
+      "name": "Rochester Americans",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:utica comets": {
+      "name": "Utica Comets",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:germany u20": {
+      "name": "Germany U20",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:norway u20": {
+      "name": "Norway U20",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:latvia u20": {
+      "name": "Latvia U20",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:usa u20": {
+      "name": "USA U20",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:vancouver canucks": {
+      "name": "Vancouver Canucks",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:utah mammoth": {
+      "name": "Utah Mammoth",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:vegas golden knights": {
+      "name": "Vegas Golden Knights",
+      "sport": "hockey",
+      "rating": 1499.8,
+      "played": 2
+    },
+    "hockey:carolina hurricanes": {
+      "name": "Carolina Hurricanes",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:oceanside shock": {
+      "name": "Oceanside Shock",
+      "sport": "hockey",
+      "rating": 1499.2,
+      "played": 2
+    },
+    "hockey:fresno falcons": {
+      "name": "Fresno Falcons",
+      "sport": "hockey",
+      "rating": 1500.8,
+      "played": 2
+    },
+    "hockey:tayfun": {
+      "name": "Tayfun",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:amurskie tigry": {
+      "name": "Amurskie Tigry",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:omskie yastreby": {
+      "name": "Omskie Yastreby",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:molot perm": {
+      "name": "Molot Perm",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:snezhnye barsy": {
+      "name": "Snezhnye Barsy",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:reaktor": {
+      "name": "Reaktor",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:karaganda": {
+      "name": "Karaganda",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:nomad astana": {
+      "name": "Nomad Astana",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:kokshetau": {
+      "name": "Kokshetau",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:torpedo": {
+      "name": "Torpedo",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:kulager": {
+      "name": "Kulager",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:gornyak rudny": {
+      "name": "Gornyak Rudny",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:toros neftekamsk": {
+      "name": "Toros Neftekamsk",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:almetyevsk": {
+      "name": "Almetyevsk",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:perm": {
+      "name": "Perm",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:bars": {
+      "name": "Bars",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:hc yugra": {
+      "name": "HC Yugra",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:dyn. altay": {
+      "name": "Dyn. Altay",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:izhevsk": {
+      "name": "Izhevsk",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:csk vvs": {
+      "name": "CSK VVS",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:neman grodno": {
+      "name": "Neman Grodno",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:brest": {
+      "name": "Brest",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:liberec u20": {
+      "name": "Liberec U20",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:kometa brno u20": {
+      "name": "Kometa Brno U20",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:shkm hodonin": {
+      "name": "SHKM Hodonin",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:velke mezirici": {
+      "name": "Velke Mezirici",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:michalovce": {
+      "name": "Michalovce",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:spisska nova ves": {
+      "name": "Spisska Nova Ves",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:akm-junior": {
+      "name": "AKM-Junior",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:stalnye lisy": {
+      "name": "Stalnye Lisy",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ska-akademiya": {
+      "name": "SKA-Akademiya",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:din. st. petersburg": {
+      "name": "Din. St. Petersburg",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:lida": {
+      "name": "Lida",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:lokomotiv orsha": {
+      "name": "Lokomotiv Orsha",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ceske budejovice": {
+      "name": "Ceske Budejovice",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:olomouc": {
+      "name": "Olomouc",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:vitkovice": {
+      "name": "Vitkovice",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:litvinov": {
+      "name": "Litvinov",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:cska moscow": {
+      "name": "CSKA Moscow",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:yekaterinburg": {
+      "name": "Yekaterinburg",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:nizhny novgorod": {
+      "name": "Nizhny Novgorod",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:ska st. petersburg": {
+      "name": "SKA St. Petersburg",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:zilina": {
+      "name": "Zilina",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:slovan bratislava": {
+      "name": "Slovan Bratislava",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ban. bystrica": {
+      "name": "Ban. Bystrica",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:nitra": {
+      "name": "Nitra",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:martin": {
+      "name": "Martin",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:ziar nad hronom": {
+      "name": "Ziar nad Hronom",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:spartak moscow": {
+      "name": "Spartak Moscow",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:dynamo moscow": {
+      "name": "Dynamo Moscow",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:kometa brno": {
+      "name": "Kometa Brno",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:mountfield hk": {
+      "name": "Mountfield HK",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:liberec": {
+      "name": "Liberec",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:kladno": {
+      "name": "Kladno",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:pardubice": {
+      "name": "Pardubice",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:karlovy vary": {
+      "name": "Karlovy Vary",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:mlada boleslav u20": {
+      "name": "Mlada Boleslav U20",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:mountfield hk u20": {
+      "name": "Mountfield HK U20",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:zvolen": {
+      "name": "Zvolen",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:dukla trencin": {
+      "name": "Dukla Trencin",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:liptovsky mikulas": {
+      "name": "Liptovsky Mikulas",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:kosice": {
+      "name": "Kosice",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:topolcany": {
+      "name": "Topolcany",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:trnava": {
+      "name": "Trnava",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:dubnica": {
+      "name": "Dubnica",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:hk detva": {
+      "name": "HK Detva",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:povazska bystrica": {
+      "name": "Povazska Bystrica",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:hc 19 humenne": {
+      "name": "HC 19 Humenne",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:nove zamky": {
+      "name": "Nove Zamky",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:hk levice": {
+      "name": "HK Levice",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:krakow": {
+      "name": "Krakow",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:unia oswiecim": {
+      "name": "Unia Oswiecim",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:zhlobin": {
+      "name": "Zhlobin",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:molodechno": {
+      "name": "Molodechno",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:sparta prague": {
+      "name": "Sparta Prague",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:mlada boleslav": {
+      "name": "Mlada Boleslav",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:tebs bratislava": {
+      "name": "TEBS Bratislava",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:skalica": {
+      "name": "Skalica",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:katowice": {
+      "name": "Katowice",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:tychy": {
+      "name": "Tychy",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:torun": {
+      "name": "Torun",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:mmks podhale": {
+      "name": "MMKS Podhale",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:graz99ers": {
+      "name": "Graz99ers",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:val pusteria": {
+      "name": "Val Pusteria",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:deac": {
+      "name": "DEAC",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:budapest akademia": {
+      "name": "Budapest Akademia",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:frederikshavn": {
+      "name": "Frederikshavn",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:sonderjyske ishockey": {
+      "name": "Sonderjyske Ishockey",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:winterthur": {
+      "name": "Winterthur",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:franches-montagnes": {
+      "name": "Franches-Montagnes",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:klagenfurt ii": {
+      "name": "Klagenfurt II",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:cortina": {
+      "name": "Cortina",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:jastrzebie": {
+      "name": "Jastrzebie",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:bytom": {
+      "name": "Bytom",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:black wings linz": {
+      "name": "Black Wings Linz",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:milano": {
+      "name": "Milano",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:hk olimpija": {
+      "name": "HK Olimpija",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:vienna capitals": {
+      "name": "Vienna Capitals",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:twk innsbruck": {
+      "name": "TWK Innsbruck",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:ferencvaros": {
+      "name": "Ferencvaros",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:villach": {
+      "name": "Villach",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:fehervar av19": {
+      "name": "Fehervar AV19",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:rungsted": {
+      "name": "Rungsted",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:aalborg": {
+      "name": "Aalborg",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:stuttgart": {
+      "name": "Stuttgart",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:selber wolfe": {
+      "name": "Selber Wolfe",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:khl sisak": {
+      "name": "KHL Sisak",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:salzburg 2": {
+      "name": "Salzburg 2",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:mont blanc": {
+      "name": "Mont Blanc",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:lyon": {
+      "name": "Lyon",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:vorarlberg": {
+      "name": "Vorarlberg",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:bolzano": {
+      "name": "Bolzano",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:lugano": {
+      "name": "Lugano",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:ambri-piotta": {
+      "name": "Ambri-Piotta",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:zug": {
+      "name": "Zug",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:bern": {
+      "name": "Bern",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ajoie": {
+      "name": "Ajoie",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:rapperswil-jona": {
+      "name": "Rapperswil-Jona",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ehc kloten": {
+      "name": "EHC Kloten",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:zurich": {
+      "name": "Zurich",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:davos": {
+      "name": "Davos",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:biel": {
+      "name": "Biel",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:la chaux-de-fonds": {
+      "name": "La Chaux-de-Fonds",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:sierre": {
+      "name": "Sierre",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:olten": {
+      "name": "Olten",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:arosa": {
+      "name": "Arosa",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:briancon": {
+      "name": "Briancon",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:nice": {
+      "name": "Nice",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:chur": {
+      "name": "Chur",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:gck lions": {
+      "name": "GCK Lions",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:belfast": {
+      "name": "Belfast",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:sheffield": {
+      "name": "Sheffield",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:ritten": {
+      "name": "Ritten",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:acroni jesenice": {
+      "name": "Acroni Jesenice",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:vipiteno": {
+      "name": "Vipiteno",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:kitzbuhel": {
+      "name": "Kitzbuhel",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:neuilly sur marne": {
+      "name": "Neuilly Sur Marne",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:dunkerque corsaires": {
+      "name": "Dunkerque Corsaires",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:chambery": {
+      "name": "Chambery",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:nantes": {
+      "name": "Nantes",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:cholet": {
+      "name": "Cholet",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:morzine-avoriaz": {
+      "name": "Morzine-Avoriaz",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:strasbourg": {
+      "name": "Strasbourg",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:meudon": {
+      "name": "Meudon",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:marseille": {
+      "name": "Marseille",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:grenoble": {
+      "name": "Grenoble",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:bordeaux": {
+      "name": "Bordeaux",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:rouen": {
+      "name": "Rouen",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:amiens": {
+      "name": "Amiens",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:angers": {
+      "name": "Angers",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:epinal": {
+      "name": "Epinal",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:valence": {
+      "name": "Valence",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:cergy-pontoise": {
+      "name": "Cergy-Pontoise",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:gap": {
+      "name": "Gap",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:anglet": {
+      "name": "Anglet",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:chamonix mont-blanc": {
+      "name": "Chamonix Mont-Blanc",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:glasgow": {
+      "name": "Glasgow",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:nottingham": {
+      "name": "Nottingham",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:gherdeina": {
+      "name": "Gherdeina",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:eisbaren": {
+      "name": "Eisbaren",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:villard": {
+      "name": "Villard",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:valenciennes": {
+      "name": "Valenciennes",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:sweden u20": {
+      "name": "Sweden U20",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:canada u20": {
+      "name": "Canada U20",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:montreal canadiens": {
+      "name": "Montreal Canadiens",
+      "sport": "hockey",
+      "rating": 1491,
+      "played": 1
+    },
+    "hockey:new york islanders": {
+      "name": "New York Islanders",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:boston bruins": {
+      "name": "Boston Bruins",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:new york rangers": {
+      "name": "New York Rangers",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:new jersey devils": {
+      "name": "New Jersey Devils",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:pittsburgh penguins": {
+      "name": "Pittsburgh Penguins",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:buffalo sabres": {
+      "name": "Buffalo Sabres",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:tampa bay lightning": {
+      "name": "Tampa Bay Lightning",
+      "sport": "hockey",
+      "rating": 1489.6,
+      "played": 1
+    },
+    "hockey:detroit red wings": {
+      "name": "Detroit Red Wings",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:toronto maple leafs": {
+      "name": "Toronto Maple Leafs",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:toronto sceptres w": {
+      "name": "Toronto Sceptres W",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:new york sirens w": {
+      "name": "New York Sirens W",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:nashville predators": {
+      "name": "Nashville Predators",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:winnipeg jets": {
+      "name": "Winnipeg Jets",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:dallas stars": {
+      "name": "Dallas Stars",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:calgary flames": {
+      "name": "Calgary Flames",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:minnesota wild": {
+      "name": "Minnesota Wild",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:los angeles kings": {
+      "name": "Los Angeles Kings",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:finland u20": {
+      "name": "Finland U20",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:switzerland u20": {
+      "name": "Switzerland U20",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:anaheim ducks": {
+      "name": "Anaheim Ducks",
+      "sport": "hockey",
+      "rating": 1509.5,
+      "played": 1
+    },
+    "hockey:vancouver goldeneyes w": {
+      "name": "Vancouver Goldeneyes W",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:boston fleet w": {
+      "name": "Boston Fleet W",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:seattle kraken": {
+      "name": "Seattle Kraken",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:san jose sharks": {
+      "name": "San Jose Sharks",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:magnitka magnitogorsk": {
+      "name": "Magnitka Magnitogorsk",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:zvezda moscow": {
+      "name": "Zvezda Moscow",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "volleyball:minas w": {
+      "name": "Minas W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:praia clube w": {
+      "name": "Praia Clube W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:madison w": {
+      "name": "Madison W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:nebraska w": {
+      "name": "Nebraska W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:kal jumbos": {
+      "name": "KAL Jumbos",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:hyundai skywalkers": {
+      "name": "Hyundai Skywalkers",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:gs caltex w": {
+      "name": "GS Caltex W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:expressway co w": {
+      "name": "Expressway Co W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:aras kargo w": {
+      "name": "Aras Kargo W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:fenerbahce w": {
+      "name": "Fenerbahce W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:istanbul gsk": {
+      "name": "Istanbul GSK",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:fenerbahce": {
+      "name": "Fenerbahce",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:yenisey w": {
+      "name": "Yenisey W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:saratov w": {
+      "name": "Saratov W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:eczacibasi w": {
+      "name": "Eczacibasi W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:thy w": {
+      "name": "THY W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:spor toto": {
+      "name": "Spor Toto",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:gebze": {
+      "name": "Gebze",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:galatasaray": {
+      "name": "Galatasaray",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:altekma": {
+      "name": "Altekma",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:csm bucuresti w": {
+      "name": "CSM Bucuresti W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:dinamo bucuresti w": {
+      "name": "Dinamo Bucuresti W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:al arabi": {
+      "name": "Al Arabi",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:al wakrah": {
+      "name": "Al Wakrah",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:sungurlu": {
+      "name": "Sungurlu",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:gaziantep genclik": {
+      "name": "Gaziantep Genclik",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:spala": {
+      "name": "Spala",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:mickiewicz kluczbork": {
+      "name": "Mickiewicz Kluczbork",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:nis": {
+      "name": "Nis",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:karadjordje topola": {
+      "name": "Karadjordje Topola",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:onikisubat": {
+      "name": "Onikisubat",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:alanya bld": {
+      "name": "Alanya Bld",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:halkbank": {
+      "name": "Halkbank",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:istanbul bb": {
+      "name": "Istanbul BB",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:napredak w": {
+      "name": "Napredak W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:zeleznicar w": {
+      "name": "Zeleznicar W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:kedzierzyn-kozle": {
+      "name": "Kedzierzyn-Kozle",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:belchatow": {
+      "name": "Belchatow",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:olympiacos": {
+      "name": "Olympiacos",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:panathinaikos": {
+      "name": "Panathinaikos",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:h. kfar saba": {
+      "name": "H. Kfar Saba",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:rehovot": {
+      "name": "Rehovot",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:czarni radom": {
+      "name": "Czarni Radom",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:sedziszow malopolski": {
+      "name": "Sedziszow Malopolski",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:fort poznan": {
+      "name": "Fort Poznan",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:swidnik": {
+      "name": "Swidnik",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:maccabi ashdod": {
+      "name": "Maccabi Ashdod",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:hapoel kiryat ata": {
+      "name": "Hapoel Kiryat Ata",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:m. hadera hefer": {
+      "name": "M. Hadera Hefer",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:hapoel jerusalem": {
+      "name": "Hapoel Jerusalem",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:ks pila w": {
+      "name": "KS Pila W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:radom w": {
+      "name": "Radom W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:jaworzno": {
+      "name": "Jaworzno",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:anioly torun": {
+      "name": "Anioly Torun",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:crvena zvezda": {
+      "name": "Crvena zvezda",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:radnicki": {
+      "name": "Radnicki",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:grosuplje w": {
+      "name": "Grosuplje W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:ankaran w": {
+      "name": "Ankaran W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:sarafand": {
+      "name": "Sarafand",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:kalamoun": {
+      "name": "Kalamoun",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:duren": {
+      "name": "Duren",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:rottenburg": {
+      "name": "Rottenburg",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:giesen": {
+      "name": "Giesen",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:warnemunde": {
+      "name": "Warnemunde",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:ukf nitra w": {
+      "name": "UKF Nitra W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:uniza zilina w": {
+      "name": "UNIZA Zilina W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:narbonne": {
+      "name": "Narbonne",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:paris": {
+      "name": "Paris",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:mulhouse w": {
+      "name": "Mulhouse W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:beziers w": {
+      "name": "Beziers W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:france avenir": {
+      "name": "France Avenir",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:harnes": {
+      "name": "Harnes",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:vgsk veliko gradiste": {
+      "name": "VGSK Veliko Gradiste",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:takovo": {
+      "name": "Takovo",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:machaal kosba": {
+      "name": "Machaal Kosba",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:hboub": {
+      "name": "Hboub",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:poitiers": {
+      "name": "Poitiers",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:chaumont": {
+      "name": "Chaumont",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:saint die des vosges w": {
+      "name": "Saint Die des Vosges W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:rc cannes w": {
+      "name": "RC Cannes W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:chikka": {
+      "name": "Chikka",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:chabeb batroun": {
+      "name": "Chabeb Batroun",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:tourcoing": {
+      "name": "Tourcoing",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:toulouse": {
+      "name": "Toulouse",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:nice": {
+      "name": "Nice",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:montpellier": {
+      "name": "Montpellier",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:st. nazaire": {
+      "name": "St. Nazaire",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:cannes": {
+      "name": "Cannes",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:royan": {
+      "name": "Royan",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:plessis robinson": {
+      "name": "Plessis Robinson",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:bordeaux w": {
+      "name": "Bordeaux W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:france avenir 2024 w": {
+      "name": "France Avenir 2024 W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:evreux w": {
+      "name": "Evreux W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:levallois paris sc w": {
+      "name": "Levallois Paris SC W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:nantes w": {
+      "name": "Nantes W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:le cannet w": {
+      "name": "Le Cannet W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:ajaccio": {
+      "name": "Ajaccio",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:chalon-sur-saone": {
+      "name": "Chalon-sur-Saone",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:illacaise": {
+      "name": "Illacaise",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:reims": {
+      "name": "Reims",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:martigues": {
+      "name": "Martigues",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:rec volley": {
+      "name": "REC Volley",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:nancy": {
+      "name": "Nancy",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:cambrai": {
+      "name": "Cambrai",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:chks chelm": {
+      "name": "ChKS Chelm",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:slepsk suwalki": {
+      "name": "Slepsk Suwalki",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:abel moda volei w": {
+      "name": "ABEL Moda Volei W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:sesi bauru w": {
+      "name": "Sesi Bauru W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:norde volei": {
+      "name": "Norde Volei",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:minas": {
+      "name": "Minas",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:minnesota w": {
+      "name": "Minnesota W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:miami w": {
+      "name": "Miami W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -5047,7 +7597,237 @@
     "football-1657653",
     "football-1622896",
     "football-1655916",
-    "football-1655917"
+    "football-1655917",
+    "baseball-186490",
+    "baseball-186491",
+    "baseball-186492",
+    "baseball-186493",
+    "baseball-186494",
+    "baseball-194007",
+    "baseball-187381",
+    "baseball-186193",
+    "baseball-193326",
+    "baseball-193327",
+    "baseball-193328",
+    "baseball-193329",
+    "baseball-186192",
+    "baseball-186194",
+    "baseball-192329",
+    "baseball-192330",
+    "baseball-192331",
+    "baseball-193266",
+    "baseball-193304",
+    "baseball-186495",
+    "baseball-186496",
+    "baseball-186497",
+    "baseball-186498",
+    "baseball-186499",
+    "handball-203277",
+    "handball-195651",
+    "handball-195654",
+    "handball-195937",
+    "handball-195062",
+    "handball-195063",
+    "handball-195065",
+    "handball-195359",
+    "handball-195653",
+    "handball-195655",
+    "handball-195656",
+    "handball-195657",
+    "handball-195938",
+    "handball-195939",
+    "handball-196111",
+    "handball-198662",
+    "handball-195361",
+    "handball-198660",
+    "handball-195058",
+    "handball-195066",
+    "handball-195355",
+    "handball-197218",
+    "handball-197219",
+    "handball-197731",
+    "handball-197734",
+    "handball-197735",
+    "handball-198663",
+    "handball-195652",
+    "handball-197212",
+    "handball-197213",
+    "handball-197215",
+    "handball-197217",
+    "handball-197732",
+    "handball-197736",
+    "handball-201758",
+    "hockey-445183",
+    "hockey-445184",
+    "hockey-435078",
+    "hockey-449746",
+    "hockey-449747",
+    "hockey-445185",
+    "hockey-445186",
+    "hockey-448720",
+    "hockey-438755",
+    "hockey-438758",
+    "hockey-438754",
+    "hockey-441290",
+    "hockey-441291",
+    "hockey-441292",
+    "hockey-442751",
+    "hockey-442753",
+    "hockey-442754",
+    "hockey-442752",
+    "hockey-446179",
+    "hockey-427092",
+    "hockey-433369",
+    "hockey-435910",
+    "hockey-438756",
+    "hockey-438757",
+    "hockey-446178",
+    "hockey-426452",
+    "hockey-426454",
+    "hockey-430800",
+    "hockey-430801",
+    "hockey-435908",
+    "hockey-435912",
+    "hockey-437076",
+    "hockey-430799",
+    "hockey-426455",
+    "hockey-426456",
+    "hockey-426457",
+    "hockey-427254",
+    "hockey-435909",
+    "hockey-435911",
+    "hockey-437072",
+    "hockey-437073",
+    "hockey-437074",
+    "hockey-437075",
+    "hockey-443416",
+    "hockey-446184",
+    "hockey-426458",
+    "hockey-437071",
+    "hockey-443415",
+    "hockey-443417",
+    "hockey-447311",
+    "hockey-449690",
+    "hockey-427918",
+    "hockey-433276",
+    "hockey-439316",
+    "hockey-443414",
+    "hockey-447312",
+    "hockey-447313",
+    "hockey-447314",
+    "hockey-447315",
+    "hockey-427919",
+    "hockey-436500",
+    "hockey-439317",
+    "hockey-441091",
+    "hockey-447316",
+    "hockey-428965",
+    "hockey-428966",
+    "hockey-428967",
+    "hockey-428968",
+    "hockey-428969",
+    "hockey-434524",
+    "hockey-434525",
+    "hockey-431283",
+    "hockey-434526",
+    "hockey-436756",
+    "hockey-439318",
+    "hockey-439320",
+    "hockey-440974",
+    "hockey-441088",
+    "hockey-441089",
+    "hockey-441092",
+    "hockey-431285",
+    "hockey-431286",
+    "hockey-431287",
+    "hockey-441090",
+    "hockey-431284",
+    "hockey-431288",
+    "hockey-436757",
+    "hockey-439321",
+    "hockey-440973",
+    "hockey-449749",
+    "hockey-445187",
+    "hockey-445188",
+    "hockey-445189",
+    "hockey-445190",
+    "hockey-445191",
+    "hockey-445192",
+    "hockey-449102",
+    "hockey-445193",
+    "hockey-445194",
+    "hockey-445195",
+    "hockey-449748",
+    "hockey-445197",
+    "hockey-449103",
+    "hockey-445196",
+    "hockey-448721",
+    "hockey-442760",
+    "volleyball-215019",
+    "volleyball-218566",
+    "volleyball-213314",
+    "volleyball-213440",
+    "volleyball-217704",
+    "volleyball-218276",
+    "volleyball-211837",
+    "volleyball-218313",
+    "volleyball-218277",
+    "volleyball-218278",
+    "volleyball-214718",
+    "volleyball-217639",
+    "volleyball-218279",
+    "volleyball-208594",
+    "volleyball-217787",
+    "volleyball-218280",
+    "volleyball-218281",
+    "volleyball-219183",
+    "volleyball-208378",
+    "volleyball-219879",
+    "volleyball-213091",
+    "volleyball-208596",
+    "volleyball-208597",
+    "volleyball-213092",
+    "volleyball-213093",
+    "volleyball-218673",
+    "volleyball-208591",
+    "volleyball-217784",
+    "volleyball-219946",
+    "volleyball-220219",
+    "volleyball-207182",
+    "volleyball-207183",
+    "volleyball-210877",
+    "volleyball-213658",
+    "volleyball-213840",
+    "volleyball-214037",
+    "volleyball-217789",
+    "volleyball-220220",
+    "volleyball-213659",
+    "volleyball-213841",
+    "volleyball-220222",
+    "volleyball-213660",
+    "volleyball-213661",
+    "volleyball-213662",
+    "volleyball-213663",
+    "volleyball-213842",
+    "volleyball-213844",
+    "volleyball-213845",
+    "volleyball-214038",
+    "volleyball-214039",
+    "volleyball-214040",
+    "volleyball-214041",
+    "volleyball-208375",
+    "volleyball-215020",
+    "volleyball-215747",
+    "volleyball-218600"
   ],
-  "bootstrap": {}
+  "bootstrap": {
+    "afl": "2026-12-23T11:46:25.289Z",
+    "american-football": "2026-12-23T11:46:33.294Z",
+    "baseball": "2026-12-23T11:46:41.464Z",
+    "handball": "2026-12-23T11:46:49.575Z",
+    "hockey": "2026-12-23T11:46:57.650Z",
+    "nba": "2026-12-23T11:47:04.023Z",
+    "rugby": "2026-12-23T11:47:12.053Z",
+    "volleyball": "2026-12-23T11:47:20.008Z"
+  }
 }
