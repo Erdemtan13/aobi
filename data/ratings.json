@@ -64,38 +64,38 @@
     "basketball:orlando magic": {
       "name": "Orlando Magic",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1498.2,
+      "played": 2
     },
     "basketball:sacramento kings": {
       "name": "Sacramento Kings",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1480.6,
+      "played": 2
     },
     "basketball:cleveland cavaliers": {
       "name": "Cleveland Cavaliers",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1520,
+      "played": 2
     },
     "basketball:new york knicks": {
       "name": "New York Knicks",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1480.3,
+      "played": 2
     },
     "basketball:charlotte hornets": {
       "name": "Charlotte Hornets",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1520,
+      "played": 2
     },
     "basketball:philadelphia 76ers": {
       "name": "Philadelphia 76ers",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1480.3,
+      "played": 2
     },
     "basketball:wichita state": {
       "name": "Wichita State",
@@ -340,26 +340,26 @@
     "basketball:brooklyn nets": {
       "name": "Brooklyn Nets",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1498.2,
+      "played": 2
     },
     "basketball:portland trail blazers": {
       "name": "Portland Trail Blazers",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1482,
+      "played": 2
     },
     "basketball:miami heat": {
       "name": "Miami Heat",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1497.7,
+      "played": 2
     },
     "basketball:chicago bulls": {
       "name": "Chicago Bulls",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1502.3,
+      "played": 2
     },
     "basketball:quimsa": {
       "name": "Quimsa",
@@ -382,8 +382,8 @@
     "basketball:se louisiana": {
       "name": "SE Louisiana",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1482,
+      "played": 2
     },
     "basketball:east texas a&m": {
       "name": "East Texas A&M",
@@ -496,38 +496,38 @@
     "basketball:minnesota timberwolves": {
       "name": "Minnesota Timberwolves",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1500,
+      "played": 2
     },
     "basketball:phoenix suns": {
       "name": "Phoenix Suns",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1499.5,
+      "played": 2
     },
     "basketball:new orleans pelicans": {
       "name": "New Orleans Pelicans",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1478.2,
+      "played": 2
     },
     "basketball:memphis grizzlies": {
       "name": "Memphis Grizzlies",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1519.5,
+      "played": 2
     },
     "basketball:san antonio spurs": {
       "name": "San Antonio Spurs",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1520,
+      "played": 2
     },
     "basketball:milwaukee bucks": {
       "name": "Milwaukee Bucks",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1480,
+      "played": 2
     },
     "basketball:texas a&m-cc": {
       "name": "Texas A&M-CC",
@@ -556,8 +556,8 @@
     "basketball:oregon state": {
       "name": "Oregon State",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1478.6,
+      "played": 2
     },
     "basketball:new mexico": {
       "name": "New Mexico",
@@ -688,26 +688,26 @@
     "basketball:los angeles lakers": {
       "name": "Los Angeles Lakers",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1498.3,
+      "played": 2
     },
     "basketball:indiana pacers": {
       "name": "Indiana Pacers",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1502.3,
+      "played": 2
     },
     "basketball:los angeles clippers": {
       "name": "Los Angeles Clippers",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1498.2,
+      "played": 2
     },
     "basketball:denver nuggets": {
       "name": "Denver Nuggets",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.7,
+      "played": 2
     },
     "basketball:new zealand breakers": {
       "name": "New Zealand Breakers",
@@ -3070,14 +3070,14 @@
     "basketball:washington wizards": {
       "name": "Washington Wizards",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1498.2,
+      "played": 2
     },
     "basketball:toronto raptors": {
       "name": "Toronto Raptors",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1482.3,
+      "played": 2
     },
     "basketball:independiente de oliva": {
       "name": "Independiente de Oliva",
@@ -3340,14 +3340,14 @@
     "basketball:oklahoma city thunder": {
       "name": "Oklahoma City Thunder",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1500,
+      "played": 2
     },
     "basketball:detroit pistons": {
       "name": "Detroit Pistons",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1501.4,
+      "played": 2
     },
     "basketball:memphis": {
       "name": "Memphis",
@@ -3604,14 +3604,14 @@
     "basketball:golden state warriors": {
       "name": "Golden State Warriors",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1480,
+      "played": 2
     },
     "basketball:dallas mavericks": {
       "name": "Dallas Mavericks",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.2,
+      "played": 2
     },
     "basketball:hawaii": {
       "name": "Hawaii",
@@ -4660,62 +4660,62 @@
     "baseball:jalisco": {
       "name": "Jalisco",
       "sport": "baseball",
-      "rating": 1499.7,
-      "played": 2
+      "rating": 1507.4,
+      "played": 3
     },
     "baseball:mazatlan": {
       "name": "Mazatlan",
       "sport": "baseball",
-      "rating": 1500.3,
-      "played": 2
+      "rating": 1492.6,
+      "played": 3
     },
     "baseball:tomateros": {
       "name": "Tomateros",
       "sport": "baseball",
-      "rating": 1499,
-      "played": 2
+      "rating": 1506.7,
+      "played": 3
     },
     "baseball:jaguares de nayarit": {
       "name": "Jaguares de Nayarit",
       "sport": "baseball",
-      "rating": 1501,
-      "played": 2
+      "rating": 1493.3,
+      "played": 3
     },
     "baseball:yaquis de obregon": {
       "name": "Yaquis de Obregon",
       "sport": "baseball",
-      "rating": 1499.7,
-      "played": 2
+      "rating": 1507.4,
+      "played": 3
     },
     "baseball:caneros mochis": {
       "name": "Caneros Mochis",
       "sport": "baseball",
-      "rating": 1500.3,
-      "played": 2
+      "rating": 1492.6,
+      "played": 3
     },
     "baseball:algodoneros": {
       "name": "Algodoneros",
       "sport": "baseball",
-      "rating": 1499.7,
-      "played": 2
+      "rating": 1507.4,
+      "played": 3
     },
     "baseball:mayos de navojoa": {
       "name": "Mayos de Navojoa",
       "sport": "baseball",
-      "rating": 1500.3,
-      "played": 2
+      "rating": 1492.6,
+      "played": 3
     },
     "baseball:hermosillo": {
       "name": "Hermosillo",
       "sport": "baseball",
-      "rating": 1515,
-      "played": 2
+      "rating": 1522,
+      "played": 3
     },
     "baseball:aguilas de mexicali": {
       "name": "Aguilas de Mexicali",
       "sport": "baseball",
-      "rating": 1485,
-      "played": 2
+      "rating": 1478,
+      "played": 3
     },
     "baseball:las tunas": {
       "name": "Las Tunas",
@@ -4732,14 +4732,14 @@
     "baseball:san juan": {
       "name": "San Juan",
       "sport": "baseball",
-      "rating": 1499.7,
-      "played": 2
+      "rating": 1492.1,
+      "played": 3
     },
     "baseball:indios de mayaguez": {
       "name": "Indios de Mayaguez",
       "sport": "baseball",
-      "rating": 1500.3,
-      "played": 2
+      "rating": 1507.9,
+      "played": 3
     },
     "baseball:gigantes del cibao": {
       "name": "Gigantes del Cibao",
@@ -4828,26 +4828,26 @@
     "baseball:criollos caguas": {
       "name": "Criollos Caguas",
       "sport": "baseball",
-      "rating": 1491.7,
-      "played": 1
+      "rating": 1484.4,
+      "played": 2
     },
     "baseball:cangrejeros": {
       "name": "Cangrejeros",
       "sport": "baseball",
-      "rating": 1508.3,
-      "played": 1
+      "rating": 1515.6,
+      "played": 2
     },
     "baseball:leones de ponce": {
       "name": "Leones de Ponce",
       "sport": "baseball",
-      "rating": 1491.7,
-      "played": 1
+      "rating": 1484.4,
+      "played": 2
     },
     "baseball:gigantes de carolina": {
       "name": "Gigantes de Carolina",
       "sport": "baseball",
-      "rating": 1508.3,
-      "played": 1
+      "rating": 1515.6,
+      "played": 2
     },
     "baseball:caimanes": {
       "name": "Caimanes",
@@ -5350,8 +5350,8 @@
     "hockey:usa u20": {
       "name": "USA U20",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1519.7,
+      "played": 2
     },
     "hockey:vancouver canucks": {
       "name": "Vancouver Canucks",
@@ -6508,8 +6508,8 @@
     "hockey:boston fleet w": {
       "name": "Boston Fleet W",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1501.1,
+      "played": 2
     },
     "hockey:seattle kraken": {
       "name": "Seattle Kraken",
@@ -6556,8 +6556,8 @@
     "volleyball:nebraska w": {
       "name": "Nebraska W",
       "sport": "volleyball",
-      "rating": 1510.6,
-      "played": 1
+      "rating": 1519.7,
+      "played": 2
     },
     "volleyball:kal jumbos": {
       "name": "KAL Jumbos",
@@ -11784,6 +11784,312 @@
       "sport": "volleyball",
       "rating": 1510.6,
       "played": 1
+    },
+    "basketball:paulistano": {
+      "name": "Paulistano",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cruzeiro": {
+      "name": "Cruzeiro",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:flamengo": {
+      "name": "Flamengo",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:pinheiros": {
+      "name": "Pinheiros",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:corinthians paulista": {
+      "name": "Corinthians Paulista",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:minas": {
+      "name": "Minas",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:botafogo": {
+      "name": "Botafogo",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:osasco": {
+      "name": "Osasco",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:butler": {
+      "name": "Butler",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:marquette": {
+      "name": "Marquette",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:santa clara": {
+      "name": "Santa Clara",
+      "sport": "basketball",
+      "rating": 1510.5,
+      "played": 1
+    },
+    "basketball:dayton": {
+      "name": "Dayton",
+      "sport": "basketball",
+      "rating": 1508.9,
+      "played": 1
+    },
+    "basketball:brasilia": {
+      "name": "Brasilia",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:franca": {
+      "name": "Franca",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:atlanta hawks": {
+      "name": "Atlanta Hawks",
+      "sport": "basketball",
+      "rating": 1509.5,
+      "played": 1
+    },
+    "basketball:marshall": {
+      "name": "Marshall",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:west virginia university": {
+      "name": "West Virginia University",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:boston celtics": {
+      "name": "Boston Celtics",
+      "sport": "basketball",
+      "rating": 1508.9,
+      "played": 1
+    },
+    "basketball:utah jazz": {
+      "name": "Utah Jazz",
+      "sport": "basketball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "basketball:houston rockets": {
+      "name": "Houston Rockets",
+      "sport": "basketball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "basketball:valdivia": {
+      "name": "Valdivia",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:leones quilpue": {
+      "name": "Leones Quilpue",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:arizona state": {
+      "name": "Arizona State",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:idaho": {
+      "name": "Idaho",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:seton hall": {
+      "name": "Seton Hall",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:st. john's (n.y.)": {
+      "name": "St. John's (N.Y.)",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "football:gala fairydean rovers": {
+      "name": "Gala Fairydean Rovers",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:tranent juniors": {
+      "name": "Tranent Juniors",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:huntly": {
+      "name": "Huntly",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:formartine united": {
+      "name": "Formartine United",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:strathspey thistle": {
+      "name": "Strathspey Thistle",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:banks o' dee": {
+      "name": "Banks O' Dee",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:waterhouse": {
+      "name": "Waterhouse",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:humble lions": {
+      "name": "Humble Lions",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:venados fc": {
+      "name": "Venados FC",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:club america": {
+      "name": "Club America",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:ld alajuelense": {
+      "name": "LD Alajuelense",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:cs cartagines": {
+      "name": "CS Cartagines",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "hockey:binghamton black bears": {
+      "name": "Binghamton Black Bears",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:danbury hat tricks": {
+      "name": "Danbury Hat Tricks",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:ottawa charge w": {
+      "name": "Ottawa Charge W",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:detroit clutch w": {
+      "name": "Detroit Clutch W",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:roanoke dawgs": {
+      "name": "Roanoke Dawgs",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:fayetteville marksmen": {
+      "name": "Fayetteville Marksmen",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:czech republic u20": {
+      "name": "Czech Republic U20",
+      "sport": "hockey",
+      "rating": 1491,
+      "played": 1
+    },
+    "hockey:evansville thunderbolts": {
+      "name": "Evansville Thunderbolts",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:birmingham bulls": {
+      "name": "Birmingham Bulls",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:pensacola ice flyers": {
+      "name": "Pensacola Ice Flyers",
+      "sport": "hockey",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "hockey:athens rock lobsters": {
+      "name": "Athens Rock Lobsters",
+      "sport": "hockey",
+      "rating": 1490.7,
+      "played": 1
+    },
+    "hockey:seattle torrent w": {
+      "name": "Seattle Torrent W",
+      "sport": "hockey",
+      "rating": 1509.6,
+      "played": 1
+    },
+    "volleyball:san francisco w": {
+      "name": "San Francisco W",
+      "sport": "volleyball",
+      "rating": 1490.9,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -12785,7 +13091,56 @@
     "volleyball-220200",
     "volleyball-220223",
     "volleyball-215748",
-    "volleyball-215749"
+    "volleyball-215749",
+    "baseball-192332",
+    "baseball-192333",
+    "baseball-192334",
+    "baseball-186500",
+    "baseball-186501",
+    "baseball-186502",
+    "baseball-186503",
+    "baseball-186504",
+    "basketball-518884",
+    "basketball-518886",
+    "basketball-518887",
+    "basketball-518888",
+    "basketball-528174",
+    "basketball-528175",
+    "basketball-515796",
+    "basketball-518889",
+    "basketball-519940",
+    "basketball-519941",
+    "basketball-519942",
+    "basketball-528176",
+    "basketball-519943",
+    "basketball-519944",
+    "basketball-519945",
+    "basketball-519946",
+    "basketball-519947",
+    "basketball-539069",
+    "basketball-519948",
+    "basketball-519949",
+    "basketball-519950",
+    "basketball-528177",
+    "basketball-528178",
+    "basketball-519951",
+    "basketball-519952",
+    "basketball-519953",
+    "basketball-519954",
+    "football-1578850",
+    "football-1547077",
+    "football-1547080",
+    "football-1659619",
+    "football-1659604",
+    "football-1657470",
+    "hockey-448722",
+    "hockey-449104",
+    "hockey-438017",
+    "hockey-449751",
+    "hockey-438018",
+    "hockey-438019",
+    "hockey-449105",
+    "volleyball-218601"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
