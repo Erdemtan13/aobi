@@ -3664,14 +3664,14 @@
     "football:arnett gardens": {
       "name": "Arnett Gardens",
       "sport": "football",
-      "rating": 1509,
-      "played": 1
+      "rating": 1499.7,
+      "played": 2
     },
     "football:racing united": {
       "name": "Racing United",
       "sport": "football",
-      "rating": 1491,
-      "played": 1
+      "rating": 1480.3,
+      "played": 2
     },
     "football:dewa united": {
       "name": "Dewa United",
@@ -4372,8 +4372,8 @@
     "football:al ittihad": {
       "name": "Al Ittihad",
       "sport": "football",
-      "rating": 1509,
-      "played": 1
+      "rating": 1517.7,
+      "played": 2
     },
     "football:tishreen": {
       "name": "Tishreen",
@@ -12840,6 +12840,444 @@
       "sport": "hockey",
       "rating": 1510.7,
       "played": 1
+    },
+    "basketball:tambov": {
+      "name": "Tambov",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:cska moscow 2": {
+      "name": "CSKA Moscow 2",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:khimki m.": {
+      "name": "Khimki M.",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:rusichi kursk": {
+      "name": "Rusichi Kursk",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:basket zivinice": {
+      "name": "Basket Zivinice",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:primorje": {
+      "name": "Primorje",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:elitzur ramla w": {
+      "name": "Elitzur Ramla W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:maccabi karmiel w": {
+      "name": "Maccabi Karmiel W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:al khowildiah": {
+      "name": "Al Khowildiah",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:mudhar": {
+      "name": "Mudhar",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:al-rayyan": {
+      "name": "Al-Rayyan",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:qatar sports": {
+      "name": "Qatar Sports",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:vojvodina novi sad": {
+      "name": "Vojvodina Novi Sad",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:mornar bar": {
+      "name": "Mornar Bar",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "football:masr": {
+      "name": "Masr",
+      "sport": "football",
+      "rating": 1491.3,
+      "played": 1
+    },
+    "football:al talaba": {
+      "name": "Al Talaba",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:erbil": {
+      "name": "Erbil",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:karbala": {
+      "name": "Karbala",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:diyala": {
+      "name": "Diyala",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:comoé": {
+      "name": "Comoé",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:rck": {
+      "name": "RCK",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:vitesse": {
+      "name": "Vitesse",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:salitas": {
+      "name": "Salitas",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:cffeb": {
+      "name": "CFFEB",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:focusport": {
+      "name": "FocuSport",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:sonabel": {
+      "name": "SONABEL",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:douanes": {
+      "name": "Douanes",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:sharjah fc": {
+      "name": "Sharjah FC",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:al ain": {
+      "name": "Al Ain",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:al-tahaddi": {
+      "name": "Al-Tahaddi",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al batnan": {
+      "name": "Al Batnan",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:trabzonspor": {
+      "name": "Trabzonspor",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:sebat gençlikspor": {
+      "name": "Sebat Gençlikspor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:bakaridjan": {
+      "name": "Bakaridjan",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:cs bamako": {
+      "name": "CS Bamako",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:djoliba": {
+      "name": "Djoliba",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:as kayes": {
+      "name": "AS Kayes",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:al kuwait": {
+      "name": "Al Kuwait",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:al fahaheel": {
+      "name": "Al Fahaheel",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:hapoel acre": {
+      "name": "Hapoel Acre",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:maccabi ahi nazareth": {
+      "name": "Maccabi Ahi Nazareth",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:hapoel azor": {
+      "name": "Hapoel Azor",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:maccabi kiryat gat": {
+      "name": "Maccabi Kiryat Gat",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:ironi nesher": {
+      "name": "Ironi Nesher",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:maccabi bnei raina": {
+      "name": "Maccabi Bnei Raina",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:maccabi yavne": {
+      "name": "Maccabi Yavne",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:maccabi herzliya": {
+      "name": "Maccabi Herzliya",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:maccabi kiryat malachi": {
+      "name": "Maccabi Kiryat Malachi",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:ironi tiberias": {
+      "name": "Ironi Tiberias",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:dinamo tirana": {
+      "name": "Dinamo Tirana",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:tirana": {
+      "name": "Tirana",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:teuta durrës": {
+      "name": "Teuta Durrës",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:egnatia rrogozhinë": {
+      "name": "Egnatia Rrogozhinë",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:dodoma jiji": {
+      "name": "Dodoma Jiji",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:young africans": {
+      "name": "Young Africans",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:beşiktaş": {
+      "name": "Beşiktaş",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:eskişehirspor": {
+      "name": "Eskişehirspor",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:ceramica cleopatra": {
+      "name": "Ceramica Cleopatra",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:al ahly": {
+      "name": "Al Ahly",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:petrojet": {
+      "name": "Petrojet",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:future fc": {
+      "name": "Future FC",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:kfar saba 1928": {
+      "name": "Kfar Saba 1928",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:dimona": {
+      "name": "Dimona",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:raja casablanca": {
+      "name": "Raja Casablanca",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:wydad ac": {
+      "name": "Wydad AC",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:dunbeholden": {
+      "name": "Dunbeholden",
+      "sport": "football",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "football:mount pleasant academy": {
+      "name": "Mount Pleasant Academy",
+      "sport": "football",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "football:tru-juice": {
+      "name": "Tru-Juice",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:montego bay united": {
+      "name": "Montego Bay United",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:molynes united": {
+      "name": "Molynes United",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:chapelton": {
+      "name": "Chapelton",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "handball:chernomorochka w": {
+      "name": "Chernomorochka W",
+      "sport": "handball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "handball:togliatti w": {
+      "name": "Togliatti W",
+      "sport": "handball",
+      "rating": 1490.9,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -13961,7 +14399,45 @@
     "hockey-438769",
     "hockey-441293",
     "hockey-442765",
-    "hockey-442767"
+    "hockey-442767",
+    "basketball-519000",
+    "basketball-519002",
+    "basketball-510500",
+    "basketball-523108",
+    "basketball-538905",
+    "basketball-539110",
+    "basketball-510501",
+    "football-1612316",
+    "football-1628082",
+    "football-1628085",
+    "football-1648565",
+    "football-1648567",
+    "football-1648568",
+    "football-1648569",
+    "football-1643089",
+    "football-1649386",
+    "football-1654410",
+    "football-1657645",
+    "football-1657650",
+    "football-1653358",
+    "football-1648061",
+    "football-1648062",
+    "football-1648068",
+    "football-1648071",
+    "football-1648072",
+    "football-1590125",
+    "football-1590128",
+    "football-1600798",
+    "football-1654399",
+    "football-1612317",
+    "football-1612318",
+    "football-1621725",
+    "football-1657501",
+    "football-1659620",
+    "football-1659621",
+    "football-1659622",
+    "football-1659623",
+    "handball-205652"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
