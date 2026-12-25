@@ -736,14 +736,14 @@
     "basketball:seoul thunders": {
       "name": "Seoul Thunders",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1519.7,
+      "played": 2
     },
     "basketball:mobis phoebus": {
       "name": "Mobis Phoebus",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1482.3,
+      "played": 2
     },
     "basketball:sichuan w": {
       "name": "Sichuan W",
@@ -760,14 +760,14 @@
     "basketball:shaanxi tianze w": {
       "name": "Shaanxi Tianze W",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1500,
+      "played": 2
     },
     "basketball:guizhou w": {
       "name": "Guizhou W",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1480.6,
+      "played": 2
     },
     "basketball:hebei w": {
       "name": "Hebei W",
@@ -802,14 +802,14 @@
     "basketball:fujian w": {
       "name": "Fujian W",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.2,
+      "played": 2
     },
     "basketball:beijing w": {
       "name": "Beijing W",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1518.2,
+      "played": 2
     },
     "basketball:zhejiang golden bulls w": {
       "name": "Zhejiang Golden Bulls W",
@@ -838,8 +838,8 @@
     "basketball:shandong": {
       "name": "Shandong",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1502.3,
+      "played": 2
     },
     "basketball:kyiv basket w": {
       "name": "Kyiv Basket W",
@@ -2080,8 +2080,8 @@
     "basketball:hapoel tel aviv": {
       "name": "Hapoel Tel Aviv",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1518,
+      "played": 2
     },
     "basketball:partizan mozzart bet": {
       "name": "Partizan Mozzart Bet",
@@ -3730,8 +3730,8 @@
     "football:chattogram": {
       "name": "Chattogram",
       "sport": "football",
-      "rating": 1511,
-      "played": 1
+      "rating": 1501.7,
+      "played": 2
     },
     "football:brothers union": {
       "name": "Brothers Union",
@@ -4174,8 +4174,8 @@
     "football:al shorta": {
       "name": "Al Shorta",
       "sport": "football",
-      "rating": 1501,
-      "played": 1
+      "rating": 1490,
+      "played": 2
     },
     "football:tigres uanl": {
       "name": "Tigres UANL",
@@ -4876,8 +4876,8 @@
     "handball:luch w": {
       "name": "Luch W",
       "sport": "handball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1498.6,
+      "played": 2
     },
     "handball:rostov-don w": {
       "name": "Rostov-Don W",
@@ -6526,8 +6526,8 @@
     "hockey:magnitka magnitogorsk": {
       "name": "Magnitka Magnitogorsk",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1478.6,
+      "played": 2
     },
     "hockey:zvezda moscow": {
       "name": "Zvezda Moscow",
@@ -6562,8 +6562,8 @@
     "volleyball:kal jumbos": {
       "name": "KAL Jumbos",
       "sport": "volleyball",
-      "rating": 1509.4,
-      "played": 1
+      "rating": 1519.7,
+      "played": 2
     },
     "volleyball:hyundai skywalkers": {
       "name": "Hyundai Skywalkers",
@@ -6574,8 +6574,8 @@
     "volleyball:gs caltex w": {
       "name": "GS Caltex W",
       "sport": "volleyball",
-      "rating": 1489.4,
-      "played": 1
+      "rating": 1500.3,
+      "played": 2
     },
     "volleyball:expressway co w": {
       "name": "Expressway Co W",
@@ -7210,14 +7210,14 @@
     "basketball:goyang sono": {
       "name": "Goyang Sono",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1517.7,
+      "played": 2
     },
     "basketball:kogas": {
       "name": "KoGas",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1502,
+      "played": 2
     },
     "basketball:kb stars w": {
       "name": "KB Stars W",
@@ -7258,14 +7258,14 @@
     "basketball:nlex road warriors": {
       "name": "NLEX Road Warriors",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1480.6,
+      "played": 2
     },
     "basketball:tnt tropang 5g": {
       "name": "TNT Tropang 5G",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1519.4,
+      "played": 2
     },
     "basketball:xac broncos": {
       "name": "Xac Broncos",
@@ -7282,38 +7282,38 @@
     "basketball:shandong w": {
       "name": "Shandong W",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1517.7,
+      "played": 2
     },
     "basketball:hefei w": {
       "name": "Hefei W",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1482.3,
+      "played": 2
     },
     "basketball:shanghai w": {
       "name": "Shanghai W",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1478.9,
+      "played": 2
     },
     "basketball:xinjiang w": {
       "name": "Xinjiang W",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.1,
+      "played": 2
     },
     "basketball:guangzhou": {
       "name": "Guangzhou",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1480,
+      "played": 2
     },
     "basketball:zhejiang guangsha": {
       "name": "Zhejiang Guangsha",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.8,
+      "played": 2
     },
     "basketball:liaoning": {
       "name": "Liaoning",
@@ -7330,8 +7330,8 @@
     "basketball:nanjing tongxi": {
       "name": "Nanjing Tongxi",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1478.9,
+      "played": 2
     },
     "basketball:shanxi zhongyu": {
       "name": "Shanxi Zhongyu",
@@ -7348,20 +7348,20 @@
     "basketball:zhejiang chouzhou": {
       "name": "Zhejiang Chouzhou",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.1,
+      "played": 2
     },
     "basketball:shanghai": {
       "name": "Shanghai",
       "sport": "basketball",
-      "rating": 1509.1,
-      "played": 1
+      "rating": 1497.7,
+      "played": 2
     },
     "basketball:sichuan": {
       "name": "Sichuan",
       "sport": "basketball",
-      "rating": 1490.9,
-      "played": 1
+      "rating": 1500,
+      "played": 2
     },
     "basketball:tianjin": {
       "name": "Tianjin",
@@ -7372,8 +7372,8 @@
     "basketball:shenzhen": {
       "name": "Shenzhen",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1500,
+      "played": 2
     },
     "basketball:xinjiang": {
       "name": "Xinjiang",
@@ -8932,8 +8932,8 @@
     "hockey:vladivostok": {
       "name": "Vladivostok",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.7,
+      "played": 2
     },
     "hockey:omskie krylia": {
       "name": "Omskie Krylia",
@@ -8968,8 +8968,8 @@
     "hockey:dinamo st. petersburg": {
       "name": "Dinamo St. Petersburg",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1501.4,
+      "played": 2
     },
     "hockey:gornyak": {
       "name": "Gornyak",
@@ -12256,14 +12256,14 @@
     "basketball:zhetysu w": {
       "name": "Zhetysu W",
       "sport": "basketball",
-      "rating": 1489.1,
-      "played": 1
+      "rating": 1478.9,
+      "played": 2
     },
     "basketball:turan w": {
       "name": "Turan W",
       "sport": "basketball",
-      "rating": 1510.9,
-      "played": 1
+      "rating": 1521.1,
+      "played": 2
     },
     "basketball:mahgol alborz": {
       "name": "Mahgol Alborz",
@@ -12796,14 +12796,14 @@
     "hockey:dynamo neva w": {
       "name": "Dynamo Neva W",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.1,
+      "played": 2
     },
     "hockey:sakhalin w": {
       "name": "Sakhalin W",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.9,
+      "played": 2
     },
     "hockey:sibirskie snaipery": {
       "name": "Sibirskie Snaipery",
@@ -13373,6 +13373,372 @@
       "name": "Dinamo-Lo",
       "sport": "volleyball",
       "rating": 1490.6,
+      "played": 1
+    },
+    "basketball:lg sakers": {
+      "name": "LG Sakers",
+      "sport": "basketball",
+      "rating": 1488.9,
+      "played": 1
+    },
+    "basketball:samsung blue minx w": {
+      "name": "Samsung Blue Minx W",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:s-birds w": {
+      "name": "S-Birds W",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:seoul knights": {
+      "name": "Seoul Knights",
+      "sport": "basketball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "basketball:sydney": {
+      "name": "Sydney",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:illawarra hawks": {
+      "name": "Illawarra Hawks",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:levanga hokkaido": {
+      "name": "Levanga Hokkaido",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:gunma": {
+      "name": "Gunma",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:utsunomiya brex": {
+      "name": "Utsunomiya Brex",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:kobe": {
+      "name": "Kobe",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:fukuoka": {
+      "name": "Fukuoka",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:kagoshima rebnise": {
+      "name": "Kagoshima Rebnise",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:galil elyon": {
+      "name": "Galil Elyon",
+      "sport": "basketball",
+      "rating": 1491.1,
+      "played": 1
+    },
+    "basketball:maccabi raanana": {
+      "name": "Maccabi Raanana",
+      "sport": "basketball",
+      "rating": 1509.1,
+      "played": 1
+    },
+    "basketball:elitzur yavne": {
+      "name": "Elitzur Yavne",
+      "sport": "basketball",
+      "rating": 1490.9,
+      "played": 1
+    },
+    "basketball:hapoel jerusalem w": {
+      "name": "Hapoel Jerusalem W",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:maccabi ashdod w": {
+      "name": "Maccabi Ashdod W",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "basketball:hapoel haifa": {
+      "name": "Hapoel Haifa",
+      "sport": "basketball",
+      "rating": 1489.1,
+      "played": 1
+    },
+    "basketball:maccabi kiryat motzkin": {
+      "name": "Maccabi Kiryat Motzkin",
+      "sport": "basketball",
+      "rating": 1510.9,
+      "played": 1
+    },
+    "football:wofoo tai po": {
+      "name": "Wofoo Tai Po",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:eastern": {
+      "name": "Eastern",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:pwd sports club": {
+      "name": "PWD Sports Club",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:bashundhara kings": {
+      "name": "Bashundhara Kings",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:mohammedan dhaka": {
+      "name": "Mohammedan Dhaka",
+      "sport": "football",
+      "rating": 1509.3,
+      "played": 1
+    },
+    "football:maccabi k. ata bialik": {
+      "name": "Maccabi K. Ata Bialik",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:beitar nahariya": {
+      "name": "Beitar Nahariya",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:hapoel marmorek": {
+      "name": "Hapoel Marmorek",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:fc jerusalem": {
+      "name": "FC Jerusalem",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:nordia jerusalem": {
+      "name": "Nordia Jerusalem",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:hapoel sderot": {
+      "name": "Hapoel Sderot",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:zaqatala": {
+      "name": "Zaqatala",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:şahdağ": {
+      "name": "Şahdağ",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:hapoel migdal haemek": {
+      "name": "Hapoel Migdal HaEmek",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:tira": {
+      "name": "Tira",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:shimshon tel aviv": {
+      "name": "Shimshon Tel Aviv",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:hapoel herzliya": {
+      "name": "Hapoel Herzliya",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:holon yermiyahu": {
+      "name": "Holon Yermiyahu",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:ironi beit shemesh": {
+      "name": "Ironi Beit Shemesh",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:maccabi nujeidat ahmed": {
+      "name": "Maccabi Nujeidat Ahmed",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:hapoel ironi karmiel": {
+      "name": "Hapoel Ironi Karmiel",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:hapoel ihud bnei jatt": {
+      "name": "Hapoel Ihud Bnei Jatt",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:ironi baka el garbiya": {
+      "name": "Ironi Baka El Garbiya",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:al quwa al jawiya": {
+      "name": "Al Quwa Al Jawiya",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:nassaji mazandaran": {
+      "name": "Nassaji Mazandaran",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:sanat naft": {
+      "name": "Sanat Naft",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:hapoel bnei musmus": {
+      "name": "Hapoel Bnei Musmus",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:tzeirey tamra": {
+      "name": "Tzeirey Tamra",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:ironi modi'in": {
+      "name": "Ironi Modi'in",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:hapoel ramat gan": {
+      "name": "Hapoel Ramat Gan",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:kiryat yam sc": {
+      "name": "Kiryat Yam SC",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:ironi kiryat shmona": {
+      "name": "Ironi Kiryat Shmona",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "football:kafr qasim": {
+      "name": "Kafr Qasim",
+      "sport": "football",
+      "rating": 1489,
+      "played": 1
+    },
+    "football:maccabi petah tikva": {
+      "name": "Maccabi Petah Tikva",
+      "sport": "football",
+      "rating": 1511,
+      "played": 1
+    },
+    "football:maccabi netanya": {
+      "name": "Maccabi Netanya",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:hapoel kfar saba": {
+      "name": "Hapoel Kfar Saba",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "handball:dinamo-sinara w": {
+      "name": "Dinamo-Sinara W",
+      "sport": "handball",
+      "rating": 1490.5,
+      "played": 1
+    },
+    "hockey:sverdlovsk region w": {
+      "name": "Sverdlovsk Region W",
+      "sport": "hockey",
+      "rating": 1489.3,
+      "played": 1
+    },
+    "hockey:khimik w": {
+      "name": "Khimik W",
+      "sport": "hockey",
+      "rating": 1510.7,
+      "played": 1
+    },
+    "hockey:khabarovsk": {
+      "name": "Khabarovsk",
+      "sport": "hockey",
+      "rating": 1509,
+      "played": 1
+    },
+    "volleyball:busan ok": {
+      "name": "Busan OK",
+      "sport": "volleyball",
+      "rating": 1489.7,
+      "played": 1
+    },
+    "volleyball:daejeon jkj w": {
+      "name": "Daejeon JKJ W",
+      "sport": "volleyball",
+      "rating": 1489.1,
       "played": 1
     }
   },
@@ -14544,7 +14910,55 @@
     "volleyball-213442",
     "volleyball-215839",
     "volleyball-212047",
-    "volleyball-220526"
+    "volleyball-220526",
+    "basketball-512152",
+    "basketball-512153",
+    "basketball-524859",
+    "basketball-512154",
+    "basketball-501277",
+    "basketball-504892",
+    "basketball-504893",
+    "basketball-538223",
+    "basketball-516794",
+    "basketball-522481",
+    "basketball-523075",
+    "basketball-539103",
+    "basketball-522484",
+    "basketball-525584",
+    "basketball-534700",
+    "basketball-534701",
+    "basketball-534702",
+    "basketball-534703",
+    "basketball-522768",
+    "basketball-522769",
+    "basketball-522771",
+    "basketball-522772",
+    "football-1647261",
+    "football-1640150",
+    "football-1640153",
+    "football-1621440",
+    "football-1621723",
+    "football-1621726",
+    "football-1630489",
+    "football-1621436",
+    "football-1621728",
+    "football-1628911",
+    "football-1621439",
+    "football-1621906",
+    "football-1628081",
+    "football-1649626",
+    "football-1621434",
+    "football-1648067",
+    "football-1648069",
+    "football-1648073",
+    "football-1648074",
+    "handball-205654",
+    "hockey-442772",
+    "hockey-446400",
+    "hockey-430812",
+    "hockey-446399",
+    "volleyball-213317",
+    "volleyball-213443"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
