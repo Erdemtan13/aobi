@@ -5506,8 +5506,8 @@
     "hockey:csk vvs": {
       "name": "CSK VVS",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1501.1,
+      "played": 2
     },
     "hockey:neman grodno": {
       "name": "Neman Grodno",
@@ -5620,14 +5620,14 @@
     "hockey:cska moscow": {
       "name": "CSKA Moscow",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1519.8,
+      "played": 2
     },
     "hockey:yekaterinburg": {
       "name": "Yekaterinburg",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1501.7,
+      "played": 2
     },
     "hockey:nizhny novgorod": {
       "name": "Nizhny Novgorod",
@@ -5686,8 +5686,8 @@
     "hockey:dynamo moscow": {
       "name": "Dynamo Moscow",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1521.1,
+      "played": 2
     },
     "hockey:kometa brno": {
       "name": "Kometa Brno",
@@ -9130,14 +9130,14 @@
     "hockey:ska-1946": {
       "name": "SKA-1946",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.1,
+      "played": 2
     },
     "hockey:dyn. moscow": {
       "name": "Dyn. Moscow",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.9,
+      "played": 2
     },
     "hockey:dizel": {
       "name": "Dizel",
@@ -13278,6 +13278,102 @@
       "sport": "handball",
       "rating": 1490.9,
       "played": 1
+    },
+    "football:al nasr sc": {
+      "name": "AL Nasr SC",
+      "sport": "football",
+      "rating": 1499,
+      "played": 1
+    },
+    "football:itesalat": {
+      "name": "Itesalat",
+      "sport": "football",
+      "rating": 1501,
+      "played": 1
+    },
+    "hockey:lada": {
+      "name": "Lada",
+      "sport": "hockey",
+      "rating": 1489,
+      "played": 1
+    },
+    "hockey:olympia": {
+      "name": "Olympia",
+      "sport": "hockey",
+      "rating": 1509.6,
+      "played": 1
+    },
+    "hockey:lokomotiv yaroslavl": {
+      "name": "Lokomotiv Yaroslavl",
+      "sport": "hockey",
+      "rating": 1489.5,
+      "played": 1
+    },
+    "hockey:shanghai": {
+      "name": "Shanghai",
+      "sport": "hockey",
+      "rating": 1489.6,
+      "played": 1
+    },
+    "volleyball:kb stars": {
+      "name": "KB Stars",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:samsung blue fangs": {
+      "name": "Samsung Blue Fangs",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:hungkuk w": {
+      "name": "Hungkuk W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:soop soopers w": {
+      "name": "SOOP SOOPers W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
+    },
+    "volleyball:aktobe w": {
+      "name": "Aktobe W",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:burevestnik w": {
+      "name": "Burevestnik W",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:novyi urengoy": {
+      "name": "Novyi Urengoy",
+      "sport": "volleyball",
+      "rating": 1489.4,
+      "played": 1
+    },
+    "volleyball:kemerovo": {
+      "name": "Kemerovo",
+      "sport": "volleyball",
+      "rating": 1510.6,
+      "played": 1
+    },
+    "volleyball:chelyabinsk": {
+      "name": "Chelyabinsk",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:dinamo-lo": {
+      "name": "Dinamo-Lo",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -14437,7 +14533,18 @@
     "football-1659621",
     "football-1659622",
     "football-1659623",
-    "handball-205652"
+    "handball-205652",
+    "football-1594954",
+    "hockey-430808",
+    "hockey-442766",
+    "hockey-438767",
+    "hockey-430809",
+    "hockey-430810",
+    "volleyball-213316",
+    "volleyball-213442",
+    "volleyball-215839",
+    "volleyball-212047",
+    "volleyball-220526"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
