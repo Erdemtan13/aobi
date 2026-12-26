@@ -352,8 +352,8 @@
     "basketball:miami heat": {
       "name": "Miami Heat",
       "sport": "basketball",
-      "rating": 1497.7,
-      "played": 2
+      "rating": 1488.9,
+      "played": 3
     },
     "basketball:chicago bulls": {
       "name": "Chicago Bulls",
@@ -11890,8 +11890,8 @@
     "basketball:boston celtics": {
       "name": "Boston Celtics",
       "sport": "basketball",
-      "rating": 1508.9,
-      "played": 1
+      "rating": 1517.7,
+      "played": 2
     },
     "basketball:utah jazz": {
       "name": "Utah Jazz",
@@ -14646,6 +14646,18 @@
       "sport": "volleyball",
       "rating": 1490.3,
       "played": 1
+    },
+    "football:gendrim": {
+      "name": "Gendrim",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:nouakchott king's": {
+      "name": "Nouakchott King's",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -15953,7 +15965,9 @@
     "volleyball-215840",
     "volleyball-217796",
     "volleyball-217800",
-    "volleyball-217801"
+    "volleyball-217801",
+    "basketball-519956",
+    "football-1660714"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
