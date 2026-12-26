@@ -94,8 +94,8 @@
     "basketball:philadelphia 76ers": {
       "name": "Philadelphia 76ers",
       "sport": "basketball",
-      "rating": 1480.3,
-      "played": 2
+      "rating": 1491.7,
+      "played": 3
     },
     "basketball:wichita state": {
       "name": "Wichita State",
@@ -496,8 +496,8 @@
     "basketball:minnesota timberwolves": {
       "name": "Minnesota Timberwolves",
       "sport": "basketball",
-      "rating": 1500,
-      "played": 2
+      "rating": 1489.1,
+      "played": 3
     },
     "basketball:phoenix suns": {
       "name": "Phoenix Suns",
@@ -688,8 +688,8 @@
     "basketball:los angeles lakers": {
       "name": "Los Angeles Lakers",
       "sport": "basketball",
-      "rating": 1498.3,
-      "played": 2
+      "rating": 1486.9,
+      "played": 3
     },
     "basketball:indiana pacers": {
       "name": "Indiana Pacers",
@@ -3340,8 +3340,8 @@
     "basketball:oklahoma city thunder": {
       "name": "Oklahoma City Thunder",
       "sport": "basketball",
-      "rating": 1500,
-      "played": 2
+      "rating": 1510.9,
+      "played": 3
     },
     "basketball:detroit pistons": {
       "name": "Detroit Pistons",
@@ -4660,26 +4660,26 @@
     "baseball:jalisco": {
       "name": "Jalisco",
       "sport": "baseball",
-      "rating": 1507.4,
-      "played": 3
+      "rating": 1515.4,
+      "played": 4
     },
     "baseball:mazatlan": {
       "name": "Mazatlan",
       "sport": "baseball",
-      "rating": 1492.6,
-      "played": 3
+      "rating": 1500.6,
+      "played": 4
     },
     "baseball:tomateros": {
       "name": "Tomateros",
       "sport": "baseball",
-      "rating": 1506.7,
-      "played": 3
+      "rating": 1514.7,
+      "played": 4
     },
     "baseball:jaguares de nayarit": {
       "name": "Jaguares de Nayarit",
       "sport": "baseball",
-      "rating": 1493.3,
-      "played": 3
+      "rating": 1485.3,
+      "played": 4
     },
     "baseball:yaquis de obregon": {
       "name": "Yaquis de Obregon",
@@ -4690,26 +4690,26 @@
     "baseball:caneros mochis": {
       "name": "Caneros Mochis",
       "sport": "baseball",
-      "rating": 1492.6,
-      "played": 3
+      "rating": 1484.6,
+      "played": 4
     },
     "baseball:algodoneros": {
       "name": "Algodoneros",
       "sport": "baseball",
-      "rating": 1507.4,
-      "played": 3
+      "rating": 1499.4,
+      "played": 4
     },
     "baseball:mayos de navojoa": {
       "name": "Mayos de Navojoa",
       "sport": "baseball",
-      "rating": 1492.6,
-      "played": 3
+      "rating": 1500.9,
+      "played": 4
     },
     "baseball:hermosillo": {
       "name": "Hermosillo",
       "sport": "baseball",
-      "rating": 1522,
-      "played": 3
+      "rating": 1513.7,
+      "played": 4
     },
     "baseball:aguilas de mexicali": {
       "name": "Aguilas de Mexicali",
@@ -5440,8 +5440,8 @@
     "hockey:kokshetau": {
       "name": "Kokshetau",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1480.3,
+      "played": 2
     },
     "hockey:torpedo": {
       "name": "Torpedo",
@@ -5452,14 +5452,14 @@
     "hockey:kulager": {
       "name": "Kulager",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1519.5,
+      "played": 2
     },
     "hockey:gornyak rudny": {
       "name": "Gornyak Rudny",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1480.5,
+      "played": 2
     },
     "hockey:toros neftekamsk": {
       "name": "Toros Neftekamsk",
@@ -6532,8 +6532,8 @@
     "hockey:zvezda moscow": {
       "name": "Zvezda Moscow",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1501.1,
+      "played": 2
     },
     "volleyball:minas w": {
       "name": "Minas W",
@@ -8944,14 +8944,14 @@
     "hockey:hc norilsk": {
       "name": "HC Norilsk",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.9,
+      "played": 2
     },
     "hockey:tolpar": {
       "name": "Tolpar",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.3,
+      "played": 2
     },
     "hockey:belye medvedi": {
       "name": "Belye Medvedi",
@@ -8962,8 +8962,8 @@
     "hockey:chelmet chelyabinsk": {
       "name": "Chelmet Chelyabinsk",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.1,
+      "played": 2
     },
     "hockey:dinamo st. petersburg": {
       "name": "Dinamo St. Petersburg",
@@ -8980,44 +8980,44 @@
     "hockey:ska-vmf st. petersburg": {
       "name": "SKA-VMF St. Petersburg",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.9,
+      "played": 2
     },
     "hockey:kurgan": {
       "name": "Kurgan",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.1,
+      "played": 2
     },
     "hockey:krasnoyarsk": {
       "name": "Krasnoyarsk",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.4,
+      "played": 2
     },
     "hockey:barys astana": {
       "name": "Barys Astana",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1479.2,
+      "played": 2
     },
     "hockey:bars kazan": {
       "name": "Bars Kazan",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1521.4,
+      "played": 2
     },
     "hockey:magnitogorsk": {
       "name": "Magnitogorsk",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1478.6,
+      "played": 2
     },
     "hockey:tractor chelyabinsk": {
       "name": "Tractor Chelyabinsk",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1520.8,
+      "played": 2
     },
     "hockey:mamonty yugry": {
       "name": "Mamonty Yugry",
@@ -9034,8 +9034,8 @@
     "hockey:rubin tyumen": {
       "name": "Rubin Tyumen",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1498.6,
+      "played": 2
     },
     "hockey:metallurg novokuznetsk": {
       "name": "Metallurg Novokuznetsk",
@@ -9052,8 +9052,8 @@
     "hockey:ryazan": {
       "name": "Ryazan",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1501.9,
+      "played": 2
     },
     "hockey:chaika": {
       "name": "Chaika",
@@ -9076,20 +9076,20 @@
     "hockey:red mashine yuniors": {
       "name": "Red Mashine Yuniors",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1480,
+      "played": 2
     },
     "hockey:tambov": {
       "name": "Tambov",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1518.1,
+      "played": 2
     },
     "hockey:kaluga": {
       "name": "Kaluga",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.7,
+      "played": 2
     },
     "hockey:soligorsk": {
       "name": "Soligorsk",
@@ -9112,8 +9112,8 @@
     "hockey:avangard omsk": {
       "name": "Avangard Omsk",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1501.4,
+      "played": 2
     },
     "hockey:red mashine atlant": {
       "name": "Red Mashine Atlant",
@@ -9124,8 +9124,8 @@
     "hockey:almaz": {
       "name": "Almaz",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1501.4,
+      "played": 2
     },
     "hockey:ska-1946": {
       "name": "SKA-1946",
@@ -9142,14 +9142,14 @@
     "hockey:dizel": {
       "name": "Dizel",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1498.1,
+      "played": 2
     },
     "hockey:akm": {
       "name": "AKM",
       "sport": "hockey",
-      "rating": 1490.7,
-      "played": 1
+      "rating": 1481.9,
+      "played": 2
     },
     "hockey:yunost minsk": {
       "name": "Yunost Minsk",
@@ -9202,8 +9202,8 @@
     "hockey:niznekamsk": {
       "name": "Niznekamsk",
       "sport": "hockey",
-      "rating": 1509.3,
-      "played": 1
+      "rating": 1498.6,
+      "played": 2
     },
     "hockey:salavat ufa": {
       "name": "Salavat Ufa",
@@ -12832,14 +12832,14 @@
     "hockey:aktobe": {
       "name": "Aktobe",
       "sport": "hockey",
-      "rating": 1489.3,
-      "played": 1
+      "rating": 1479.2,
+      "played": 2
     },
     "hockey:beibarys atyrau": {
       "name": "Beibarys Atyrau",
       "sport": "hockey",
-      "rating": 1510.7,
-      "played": 1
+      "rating": 1520.8,
+      "played": 2
     },
     "basketball:tambov": {
       "name": "Tambov",
@@ -14658,6 +14658,66 @@
       "sport": "football",
       "rating": 1491,
       "played": 1
+    },
+    "football:attram de visser": {
+      "name": "Attram de Visser",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:home stars": {
+      "name": "Home Stars",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "football:northern city": {
+      "name": "Northern City",
+      "sport": "football",
+      "rating": 1509,
+      "played": 1
+    },
+    "football:wa power": {
+      "name": "Wa Power",
+      "sport": "football",
+      "rating": 1491,
+      "played": 1
+    },
+    "hockey:dinamo-shinnik": {
+      "name": "Dinamo-Shinnik",
+      "sport": "hockey",
+      "rating": 1491,
+      "played": 1
+    },
+    "hockey:orsk": {
+      "name": "Orsk",
+      "sport": "hockey",
+      "rating": 1509.6,
+      "played": 1
+    },
+    "hockey:almaty": {
+      "name": "Almaty",
+      "sport": "hockey",
+      "rating": 1509,
+      "played": 1
+    },
+    "hockey:buran voronezh": {
+      "name": "Buran Voronezh",
+      "sport": "hockey",
+      "rating": 1509,
+      "played": 1
+    },
+    "volleyball:gunma greenwings w": {
+      "name": "Gunma Greenwings W",
+      "sport": "volleyball",
+      "rating": 1509.4,
+      "played": 1
+    },
+    "volleyball:nec red rockets w": {
+      "name": "NEC Red Rockets W",
+      "sport": "volleyball",
+      "rating": 1490.6,
+      "played": 1
     }
   },
   "processedMatchIds": [
@@ -15967,7 +16027,31 @@
     "volleyball-217800",
     "volleyball-217801",
     "basketball-519956",
-    "football-1660714"
+    "football-1660714",
+    "baseball-186505",
+    "baseball-186506",
+    "baseball-186507",
+    "baseball-186508",
+    "basketball-519957",
+    "basketball-519958",
+    "football-1631068",
+    "football-1631081",
+    "hockey-438772",
+    "hockey-442769",
+    "hockey-442771",
+    "hockey-442773",
+    "hockey-430813",
+    "hockey-441296",
+    "hockey-441298",
+    "hockey-442774",
+    "hockey-430811",
+    "hockey-441297",
+    "hockey-442775",
+    "hockey-430814",
+    "hockey-438771",
+    "hockey-442768",
+    "hockey-442770",
+    "volleyball-219009"
   ],
   "bootstrap": {
     "afl": "2026-12-23T11:46:25.289Z",
